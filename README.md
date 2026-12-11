@@ -1,5 +1,7 @@
 # SohSohLearning
 
+> Open the main site index: [index.html](./index.html)
+
 A structured web development learning repository organized by technology level:
 
 - **1.HTML** = Pure HTML only

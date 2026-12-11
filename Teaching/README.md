@@ -1,5 +1,7 @@
 # Teaching Materials
 
+[← Root Home](../index.html)
+
 This folder contains teaching lessons for **HTML**, **CSS**, and **JavaScript**.
 
 ## Structure

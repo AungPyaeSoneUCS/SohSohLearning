@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SohSohLearning</title>
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--text:#e5e7eb;--muted:#94a3b8;--accent:#38bdf8;--border:#1f2937}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#0b1220,#0f172a);color:var(--text);line-height:1.7}
+    .wrap{max-width:1100px;margin:0 auto;padding:40px 20px}
+    .hero{background:rgba(17,24,39,.9);border:1px solid var(--border);border-radius:22px;padding:32px;margin-bottom:24px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+    h1{margin:0 0 10px;font-size:clamp(30px,5vw,48px)} p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px}
+    .card h2{margin:0 0 8px;font-size:24px;color:#fff}
+    .card p{margin:0 0 14px}
+    a.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;font-weight:700}
+    a.btn:hover{background:#1d4ed8}
+    .links a{color:var(--accent);text-decoration:none} .links a:hover{text-decoration:underline}
+    ul{padding-left:20px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>SohSohLearning</h1>
+      <p>A structured web development learning repository organized by technology level.</p>
+      <p class="links">Documentation: <a href="./README.md">README.md</a></p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>1. HTML</h2>
+        <p>Pure HTML only (Day 001 - Day 100).</p>
+        <a class="btn" href="./1.HTML/index.html">Open HTML Folder</a>
+      </article>
+      <article class="card">
+        <h2>2. CSS</h2>
+        <p>HTML + External CSS (Day 001 - Day 100).</p>
+        <a class="btn" href="./2.CSS/index.html">Open CSS Folder</a>
+      </article>
+      <article class="card">
+        <h2>3. JS</h2>
+        <p>HTML + External CSS + External JavaScript (Day 001 - Day 100).</p>
+        <a class="btn" href="./3.JS/index.html">Open JS Folder</a>
+      </article>
+      <article class="card">
+        <h2>4. HTML+CSS+JS Projects</h2>
+        <p>150 practical projects (including shopping cart, restaurant POS, table menu, movies, audio player, bookshelf).</p>
+        <a class="btn" href="./4.HTML-CSS-JS-Project-150/index.html">Open 150 Projects</a>
+      </article>
+      <article class="card">
+        <h2>Teaching</h2>
+        <p>HTML, CSS, and JS teaching lessons (24 topics each, .html + .md).</p>
+        <a class="btn" href="./Teaching/README.md">Open Teaching</a>
+      </article>
+    </section>
+
+    <section class="card" style="margin-top:24px">
+      <h2>Quick Links</h2>
+      <ul class="links">
+        <li><a href="./1.HTML/index.html">1.HTML index</a></li>
+        <li><a href="./2.CSS/index.html">2.CSS index</a></li>
+        <li><a href="./3.JS/index.html">3.JS index</a></li>
+        <li><a href="./3.JS/JS-150-Projects/index.html">3.JS / JS-150-Projects</a></li>
+        <li><a href="./4.HTML-CSS-JS-Project-150/index.html">4.HTML-CSS-JS-Project-150 index</a></li>
+        <li><a href="./Teaching/HTML/index.html">Teaching HTML index</a></li>
+        <li><a href="./Teaching/CSS/index.html">Teaching CSS index</a></li>
+        <li><a href="./Teaching/JS/index.html">Teaching JS index</a></li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
