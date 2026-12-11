@@ -4,40 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Day 080 - Dialog Element</title>
-  <link rel="stylesheet" href="../../2.CSS/Day080-Dialog-Element/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <p class="day-badge">Day 080 • Advanced</p>
+  <header>
+    <p>Day 080 • Advanced</p>
     <h1>Dialog Element</h1>
-    <p class="subtitle">Native dialog element</p>
+    <p>Native dialog element</p>
   </header>
 
-  <main class="container">
-    <section class="card">
+  <main>
+    <section>
       <h2>Lesson Overview</h2>
-      <p>This page demonstrates <strong>dialog element</strong> using pure HTML structure with external CSS and external JavaScript.</p>
+      <p>This page demonstrates <strong>dialog element</strong> using pure HTML only.</p>
     </section>
 
-    <section class="card">
+    <section>
       <h2>Example</h2>
-      <div id="exampleArea" class="example-area">
-        <button type="button" id="openDialogBtn">Open Dialog</button><dialog id="demoDialog"><p>This is a native dialog.</p><button type="button" id="closeDialogBtn">Close</button></dialog>
-      </div>
+      <button type="button" id="openDialogBtn">Open Dialog</button>
+      <dialog id="demoDialog">
+        <p>This is a native dialog.</p>
+        <button type="button" id="closeDialogBtn">Close</button>
+      </dialog>
     </section>
 
-    <section class="card">
-      <h2>Interactive Action</h2>
-      <p class="hint">Click the button to see JavaScript interaction.</p>
-      <button id="actionBtn" type="button">Run Example</button>
-      <p id="output" class="output" aria-live="polite"></p>
+    <section>
+      <h2>Notes</h2>
+      <p>This version is pure HTML only.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>SohSohLearning • HTML Day 080</p>
+  <footer>
+    <p>SohSohLearning • Day 080</p>
   </footer>
 
-  <script src="../../3.JS/Day080-Dialog-Element/script.js"></script>
 </body>
 </html>

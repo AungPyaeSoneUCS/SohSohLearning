@@ -4,40 +4,46 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Day 067 - Settings Form</title>
-  <link rel="stylesheet" href="../../2.CSS/Day067-Settings-Form/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <p class="day-badge">Day 067 • Intermediate</p>
+  <header>
+    <p>Day 067 • Intermediate</p>
     <h1>Settings Form</h1>
-    <p class="subtitle">Settings page form</p>
+    <p>Settings page form</p>
   </header>
 
-  <main class="container">
-    <section class="card">
+  <main>
+    <section>
       <h2>Lesson Overview</h2>
-      <p>This page demonstrates <strong>settings form</strong> using pure HTML structure with external CSS and external JavaScript.</p>
+      <p>This page demonstrates <strong>settings form</strong> using pure HTML only.</p>
     </section>
 
-    <section class="card">
+    <section>
       <h2>Example</h2>
-      <div id="exampleArea" class="example-area">
-        <form class="demo-form" action="#" method="get"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Enter your name"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="Enter your email"><button type="submit">Submit</button></form>
-      </div>
+      <form action="#" method="get">
+        <p>
+          <label for="name">Name</label><br>
+          <input id="name" name="name" type="text" placeholder="Enter your name">
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input id="email" name="email" type="email" placeholder="Enter your email">
+        </p>
+        <p>
+          <button type="submit">Submit</button>
+        </p>
+      </form>
     </section>
 
-    <section class="card">
-      <h2>Interactive Action</h2>
-      <p class="hint">Click the button to see JavaScript interaction.</p>
-      <button id="actionBtn" type="button">Run Example</button>
-      <p id="output" class="output" aria-live="polite"></p>
+    <section>
+      <h2>Notes</h2>
+      <p>This version is pure HTML only.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>SohSohLearning • HTML Day 067</p>
+  <footer>
+    <p>SohSohLearning • Day 067</p>
   </footer>
 
-  <script src="../../3.JS/Day067-Settings-Form/script.js"></script>
 </body>
 </html>

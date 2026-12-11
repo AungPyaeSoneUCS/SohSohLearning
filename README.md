@@ -1,38 +1,41 @@
 # SohSohLearning
 
-A structured web development learning repository organized into **HTML**, **CSS**, and **JavaScript** with a day-by-day path from **basic to advanced**.
+A structured web development learning repository organized by technology level:
+
+- **1.HTML** = Pure HTML only
+- **2.CSS** = HTML + External CSS
+- **3.JS** = HTML + External CSS + External JavaScript
 
 ## Root Structure
 
 ```text
 SohSohLearning/
-├── 1.HTML/                  # Pure HTML lessons (Day 001 - Day 100)
-├── 2.CSS/                   # External CSS files (Day 001 - Day 100)
-├── 3.JS/                    # External JavaScript files (Day 001 - Day 100)
+├── 1.HTML/                  # Pure HTML only (Day 001 - Day 100)
+├── 2.CSS/                   # HTML + CSS (Day 001 - Day 100)
+├── 3.JS/                    # HTML + CSS + JS (Day 001 - Day 100)
 └── README.md
 ```
 
-## Learning Path (Day 001 - Day 100)
+## Day Structure (001 - 100)
 
-The lessons are split by level:
+Each day exists in all three folders with the same topic name:
+
+```text
+1.HTML/Day001-Introduction-to-HTML/index.html          # Pure HTML only
+
+2.CSS/Day001-Introduction-to-HTML/index.html           # HTML page
+2.CSS/Day001-Introduction-to-HTML/style.css            # External CSS
+
+3.JS/Day001-Introduction-to-HTML/index.html            # HTML page
+3.JS/Day001-Introduction-to-HTML/style.css             # External CSS
+3.JS/Day001-Introduction-to-HTML/script.js             # External JS
+```
+
+## Level Split
 
 - **Day 001 - Day 030**: Basic
 - **Day 031 - Day 070**: Intermediate
 - **Day 071 - Day 100**: Advanced
-
-Each day uses the same folder name across all three roots:
-
-```text
-1.HTML/Day001-Introduction/index.html
-2.CSS/Day001-Introduction/style.css
-3.JS/Day001-Introduction/script.js
-```
-
-### How the files connect
-
-- HTML is kept **pure/structural** and links to external assets.
-- CSS is stored in `2.CSS/` and connected with `<link rel="stylesheet" ...>`.
-- JavaScript is stored in `3.JS/` and connected with `<script src="..."></script>`.
 
 ## Included Projects
 
@@ -42,8 +45,7 @@ Each day uses the same folder name across all three roots:
 
 ## How to Run
 
-1. Open any `1.HTML/DayXXX-.../index.html` file in your browser.
-2. For best results, run a local server from the repository root:
+Open any `index.html` file in your browser, or run a local server from the repository root:
 
 ```bash
 python -m http.server 8000
@@ -51,12 +53,6 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Tech Stack
-
-- HTML5 (Pure HTML structure)
-- CSS3 (External stylesheets)
-- JavaScript (External scripts)
-
 ## Goal
 
-Practice web development step by step with a clean folder structure and connected HTML, CSS, and JS files.
+Practice the same topics in 3 stages: first HTML structure, then styling with CSS, then interactivity with JavaScript.
