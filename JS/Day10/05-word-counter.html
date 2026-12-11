@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Counter</title>
+</head>
+<body>
+    <h1>Word Counter</h1>
+    <textarea id="text" rows="6" cols="40" placeholder="Type something..."></textarea>
+    <br>
+    <button onclick="countWords()">Count</button>
+    <p id="result"></p>
+
+    <script>
+        function countWords() {
+            let text = document.getElementById("text").value.trim();
+            let words = text === "" ? 0 : text.split(/\s+/).length;
+            let chars = document.getElementById("text").value.length;
+            document.getElementById("result").innerText = "Words: " + words + " | Characters: " + chars;
+        }
+    </script>
+</body>
+</html>

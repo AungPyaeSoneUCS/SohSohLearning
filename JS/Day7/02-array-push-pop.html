@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Push Pop</title>
+</head>
+<body>
+    <h1>Push and Pop</h1>
+    <input type="text" id="item" placeholder="Enter a fruit">
+    <button onclick="addItem()">Push</button>
+    <button onclick="removeItem()">Pop</button>
+    <p id="result"></p>
+
+    <script>
+        let fruits = ["Apple", "Banana"];
+
+        function display() {
+            document.getElementById("result").innerText = "Fruits: " + fruits.join(", ");
+        }
+
+        function addItem() {
+            let item = document.getElementById("item").value.trim();
+            if (item !== "") {
+                fruits.push(item);
+                document.getElementById("item").value = "";
+            }
+            display();
+        }
+
+        function removeItem() {
+            fruits.pop();
+            display();
+        }
+
+        display();
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Basics</title>
+</head>
+<body>
+    <h1>Array Basics</h1>
+    <button onclick="showArray()">Show Array</button>
+    <p id="result"></p>
+
+    <script>
+        function showArray() {
+            let colors = ["Red", "Green", "Blue", "Yellow"];
+            let output = "";
+            output += "Array: " + colors.join(", ") + "\n";
+            output += "First item: " + colors[0] + "\n";
+            output += "Last item: " + colors[colors.length - 1] + "\n";
+            output += "Length: " + colors.length;
+            document.getElementById("result").innerText = output;
+        }
+    </script>
+</body>
+</html>

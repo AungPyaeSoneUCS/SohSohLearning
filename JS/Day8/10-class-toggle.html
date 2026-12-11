@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Toggle</title>
+</head>
+<body>
+    <h1>Toggle Class Example</h1>
+
+    <style>
+        #box {
+            width: 200px;
+            padding: 20px;
+            background-color: lightgray;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        #box.active {
+            background-color: lightgreen;
+            color: darkgreen;
+            font-weight: bold;
+        }
+    </style>
+
+    <div id="box">My Box</div>
+    <button onclick="toggleBox()">Toggle Style</button>
+
+    <script>
+        function toggleBox() {
+            document.getElementById("box").classList.toggle("active");
+        }
+    </script>
+</body>
+</html>

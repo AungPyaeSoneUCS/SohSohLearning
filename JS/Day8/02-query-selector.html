@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>querySelector</title>
+</head>
+<body>
+    <h1>querySelector Example</h1>
+    <p class="message">This is the first message.</p>
+    <p class="message">This is the second message.</p>
+    <button onclick="changeFirst()">Change First</button>
+    <button onclick="changeAll()">Change All</button>
+
+    <script>
+        function changeFirst() {
+            document.querySelector(".message").innerText = "First message changed!";
+        }
+
+        function changeAll() {
+            let items = document.querySelectorAll(".message");
+            items.forEach(function (item, index) {
+                item.innerText = "Message " + (index + 1) + " changed!";
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setTimeout</title>
+</head>
+<body>
+    <h1>setTimeout Example</h1>
+    <button onclick="showMessage()">Show Message After 2 Seconds</button>
+    <p id="result"></p>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerText = "Please wait...";
+            setTimeout(function () {
+                document.getElementById("result").innerText = "Hello! This message appeared after 2 seconds.";
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Methods</title>
+</head>
+<body>
+    <h1>Object with Methods</h1>
+    <button onclick="showInfo()">Show Info</button>
+    <p id="result"></p>
+
+    <script>
+        let car = {
+            brand: "Toyota",
+            model: "Corolla",
+            year: 2020,
+            getInfo: function () {
+                return this.brand + " " + this.model + " (" + this.year + ")";
+            }
+        };
+
+        function showInfo() {
+            document.getElementById("result").innerText = car.getInfo();
+        }
+    </script>
+</body>
+</html>

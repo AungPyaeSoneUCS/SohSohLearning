@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Find and Sort</title>
+</head>
+<body>
+    <h1>Find and Sort</h1>
+    <button onclick="runExample()">Run</button>
+    <pre id="result"></pre>
+
+    <script>
+        function runExample() {
+            let numbers = [40, 10, 100, 25, 5];
+            let found = numbers.find(function (n) { return n > 30; });
+            let sortedAsc = [...numbers].sort(function (a, b) { return a - b; });
+            let sortedDesc = [...numbers].sort(function (a, b) { return b - a; });
+
+            let output = "";
+            output += "Original: " + numbers.join(", ") + "\n";
+            output += "First number > 30 (find): " + found + "\n";
+            output += "Sorted ascending: " + sortedAsc.join(", ") + "\n";
+            output += "Sorted descending: " + sortedDesc.join(", ");
+            document.getElementById("result").innerText = output;
+        }
+    </script>
+</body>
+</html>

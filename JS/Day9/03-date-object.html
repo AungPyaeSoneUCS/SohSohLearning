@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Object</title>
+</head>
+<body>
+    <h1>Date Object</h1>
+    <button onclick="showDate()">Show Date Info</button>
+    <pre id="result"></pre>
+
+    <script>
+        function showDate() {
+            let now = new Date();
+            let output = "";
+            output += "Full date: " + now + "\n";
+            output += "Year: " + now.getFullYear() + "\n";
+            output += "Month (0-11): " + now.getMonth() + "\n";
+            output += "Date: " + now.getDate() + "\n";
+            output += "Day (0=Sun): " + now.getDay() + "\n";
+            output += "Hours: " + now.getHours() + "\n";
+            output += "Minutes: " + now.getMinutes() + "\n";
+            output += "Seconds: " + now.getSeconds();
+            document.getElementById("result").innerText = output;
+        }
+    </script>
+</body>
+</html>

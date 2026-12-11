@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Case</title>
+</head>
+<body>
+    <h1>Switch Case Example</h1>
+    <label for="day">Enter a number (1-7):</label>
+    <input type="number" id="day">
+    <button onclick="showDay()">Show Day</button>
+    <p id="result"></p>
+
+    <script>
+        function showDay() {
+            let day = Number(document.getElementById("day").value);
+            let name = "";
+
+            switch (day) {
+                case 1:
+                    name = "Monday";
+                    break;
+                case 2:
+                    name = "Tuesday";
+                    break;
+                case 3:
+                    name = "Wednesday";
+                    break;
+                case 4:
+                    name = "Thursday";
+                    break;
+                case 5:
+                    name = "Friday";
+                    break;
+                case 6:
+                    name = "Saturday";
+                    break;
+                case 7:
+                    name = "Sunday";
+                    break;
+                default:
+                    name = "Invalid day number";
+            }
+
+            document.getElementById("result").innerText = name;
+        }
+    </script>
+</body>
+</html>

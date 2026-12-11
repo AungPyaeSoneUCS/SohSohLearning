@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break and Continue</title>
+</head>
+<body>
+    <h1>Break and Continue</h1>
+    <button onclick="runExample()">Run Example</button>
+    <pre id="result"></pre>
+
+    <script>
+        function runExample() {
+            let output = "Continue (skip 3):\n";
+            for (let i = 1; i <= 5; i++) {
+                if (i === 3) {
+                    continue;
+                }
+                output += i + " ";
+            }
+
+            output += "\n\nBreak (stop at 4):\n";
+            for (let i = 1; i <= 5; i++) {
+                if (i === 4) {
+                    break;
+                }
+                output += i + " ";
+            }
+
+            document.getElementById("result").innerText = output;
+        }
+    </script>
+</body>
+</html>

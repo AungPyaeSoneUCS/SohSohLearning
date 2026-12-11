@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onclick Event</title>
+</head>
+<body>
+    <h1>Onclick Event</h1>
+    <button id="btn">Click Me</button>
+    <p id="result">Button not clicked yet.</p>
+
+    <script>
+        let count = 0;
+        let button = document.getElementById("btn");
+
+        button.onclick = function () {
+            count++;
+            document.getElementById("result").innerText = "Button clicked " + count + " time(s).";
+        };
+    </script>
+</body>
+</html>

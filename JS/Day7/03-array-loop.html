@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Loop</title>
+</head>
+<body>
+    <h1>Loop Through an Array</h1>
+    <button onclick="listNames()">Show Names</button>
+    <ul id="list"></ul>
+
+    <script>
+        function listNames() {
+            let names = ["Mg Mg", "Aye Aye", "Ko Ko", "Su Su", "Hla Hla"];
+            let list = document.getElementById("list");
+            list.innerHTML = "";
+
+            for (let i = 0; i < names.length; i++) {
+                let li = document.createElement("li");
+                li.innerText = (i + 1) + ". " + names[i];
+                list.appendChild(li);
+            }
+        }
+    </script>
+</body>
+</html>

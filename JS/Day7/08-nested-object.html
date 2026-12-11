@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Object</title>
+</head>
+<body>
+    <h1>Nested Object</h1>
+    <button onclick="showStudent()">Show Student</button>
+    <pre id="result"></pre>
+
+    <script>
+        function showStudent() {
+            let student = {
+                name: "Aung Aung",
+                address: {
+                    city: "Mandalay",
+                    country: "Myanmar"
+                },
+                marks: {
+                    math: 90,
+                    english: 85
+                }
+            };
+
+            let output = "";
+            output += "Name: " + student.name + "\n";
+            output += "City: " + student.address.city + "\n";
+            output += "Country: " + student.address.country + "\n";
+            output += "Math: " + student.marks.math + "\n";
+            output += "English: " + student.marks.english;
+            document.getElementById("result").innerText = output;
+        }
+    </script>
+</body>
+</html>
