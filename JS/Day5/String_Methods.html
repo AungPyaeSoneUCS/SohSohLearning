@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Methods</title>
+</head>
+<body>
+    <h1>JavaScript String Methods</h1>
+
+    <label for="textInput">Enter some text:</label>
+    <input type="text" id="textInput" value="Hello JavaScript World" size="30">
+    <button onclick="showStringMethods()">Show Results</button>
+
+    <pre id="output"></pre>
+
+    <script>
+        function showStringMethods() {
+            let text = document.getElementById("textInput").value;
+            let result = "";
+
+            result += "Original: " + text + "\n";
+            result += "Length: " + text.length + "\n";
+            result += "toUpperCase(): " + text.toUpperCase() + "\n";
+            result += "toLowerCase(): " + text.toLowerCase() + "\n";
+            result += "trim(): '" + text.trim() + "'\n";
+            result += "slice(0, 5): " + text.slice(0, 5) + "\n";
+            result += "replace('JavaScript', 'JS'): " + text.replace("JavaScript", "JS") + "\n";
+            result += "includes('Java'): " + text.includes("Java") + "\n";
+            result += "startsWith('Hello'): " + text.trim().startsWith("Hello") + "\n";
+            result += "endsWith('World'): " + text.trim().endsWith("World") + "\n";
+            result += "split(' '): [" + text.trim().split(" ").join(", ") + "]\n";
+            result += "charAt(0): " + text.charAt(0) + "\n";
+            result += "indexOf('JavaScript'): " + text.indexOf("JavaScript") + "\n";
+
+            document.getElementById("output").innerText = result;
+        }
+    </script>
+</body>
+</html>

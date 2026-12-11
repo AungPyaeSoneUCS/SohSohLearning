@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Objects</title>
+</head>
+<body>
+    <h1>JavaScript Objects</h1>
+
+    <button onclick="showStudent()">Show Student Info</button>
+    <button onclick="updateAge()">Increase Age</button>
+
+    <p id="info"></p>
+
+    <script>
+        let student = {
+            name: "Aung Aung",
+            age: 20,
+            major: "Computer Science",
+            skills: ["HTML", "CSS", "JavaScript"],
+            greet: function () {
+                return "Hello, my name is " + this.name + ".";
+            }
+        };
+
+        function showStudent() {
+            let message = "";
+            message += student.greet() + "\n";
+            message += "Name: " + student.name + "\n";
+            message += "Age: " + student.age + "\n";
+            message += "Major: " + student.major + "\n";
+            message += "Skills: " + student.skills.join(", ") + "\n";
+
+            // Loop through object properties
+            message += "\nAll properties:\n";
+            for (let key in student) {
+                if (typeof student[key] !== "function") {
+                    message += key + ": " + student[key] + "\n";
+                }
+            }
+
+            document.getElementById("info").innerText = message;
+        }
+
+        function updateAge() {
+            student.age = student.age + 1;
+            document.getElementById("info").innerText =
+                student.name + " is now " + student.age + " years old.";
+        }
+    </script>
+</body>
+</html>
