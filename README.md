@@ -5,14 +5,16 @@ A structured web development learning repository organized by technology level:
 - **1.HTML** = Pure HTML only
 - **2.CSS** = HTML + External CSS
 - **3.JS** = HTML + External CSS + External JavaScript
+- **4.HTML-CSS-JS-Project-150** = 150 practical HTML + CSS + JS projects
 
 ## Root Structure
 
 ```text
 SohSohLearning/
-├── 1.HTML/                  # Pure HTML only (Day 001 - Day 100)
-├── 2.CSS/                   # HTML + CSS (Day 001 - Day 100)
-├── 3.JS/                    # HTML + CSS + JS (Day 001 - Day 100)
+├── 1.HTML/                        # Pure HTML only (Day 001 - Day 100)
+├── 2.CSS/                         # HTML + CSS (Day 001 - Day 100)
+├── 3.JS/                          # HTML + CSS + JS (Day 001 - Day 100)
+├── 4.HTML-CSS-JS-Project-150/     # 150 HTML + CSS + JS projects
 └── README.md
 ```
 
@@ -42,6 +44,9 @@ Each day exists in all three folders with the same topic name:
 - `1.HTML/TaKuKu/` — small HTML practice project
 - `3.JS/JS-150-Projects/` — 150 JavaScript examples and mini projects  
   Open: [`3.JS/JS-150-Projects/index.html`](./3.JS/JS-150-Projects/index.html)
+- `4.HTML-CSS-JS-Project-150/` — 150 complete HTML + CSS + JS projects (each with `index.html`, `style.css`, `script.js`)  
+  Includes: Shopping Cart, Restaurant POS, Table Menu, Movie Search/Watchlist, Audio Player, Bookshelf, and more.  
+  Open: [`4.HTML-CSS-JS-Project-150/index.html`](./4.HTML-CSS-JS-Project-150/index.html)
 
 ## How to Run
 

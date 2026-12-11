@@ -1,0 +1,4 @@
+const images=[{src:'https://picsum.photos/seed/p1/800/400',caption:'Image 1'},{src:'https://picsum.photos/seed/p2/800/400',caption:'Image 2'},{src:'https://picsum.photos/seed/p3/800/400',caption:'Image 3'},{src:'https://picsum.photos/seed/p4/800/400',caption:'Image 4'}];
+const gallery=document.getElementById('gallery'); const preview=document.getElementById('preview'); const caption=document.getElementById('caption');
+gallery.innerHTML=images.map((img,i)=>`<div class="panel" style="cursor:pointer" onclick="show(${i})"><img src="${img.src}" alt="${img.caption}"><p>${img.caption}</p></div>`).join('');
+function show(i){preview.src=images[i].src; caption.textContent=images[i].caption;} show(0);

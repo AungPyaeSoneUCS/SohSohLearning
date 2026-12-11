@@ -1,0 +1,3 @@
+const nameEl=document.getElementById('name'); const valueEl=document.getElementById('value'); const result=document.getElementById('result');
+document.getElementById('calcBtn').onclick=()=>{const n=nameEl.value.trim()||'User'; const v=Number(valueEl.value||0); result.textContent='Name: '+n+'\nValue: '+v+'\nDouble: '+(v*2)+'\nHalf: '+(v/2);};
+document.getElementById('resetBtn').onclick=()=>{nameEl.value=''; valueEl.value=''; result.textContent='Enter values and click the button.';};

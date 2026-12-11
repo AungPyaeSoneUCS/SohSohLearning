@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>065 - Table Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Table Menu</h1>
+    <p>Project 065 / 150 • HTML + CSS + JS</p>
+  </header>
+  <main class="container">
+    <section class="card"><h2>Table Menu</h2><div class="row"><label>Table No: <select id="tableNo"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div></section>
+    <section class="card"><h2>Menu</h2><div id="menu" class="grid"></div></section>
+    <section class="card"><h2>Table Order</h2><ul id="order" class="list"></ul><p class="total">Total: $<span id="total">0.00</span></p><button id="submitOrder">Submit Order</button> <button id="clearOrder" class="secondary">Clear</button><p id="msg" class="muted"></p></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

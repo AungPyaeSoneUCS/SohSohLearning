@@ -1,0 +1,4 @@
+let score=0; const scoreEl=document.getElementById('score'); const status=document.getElementById('status'); const board=document.getElementById('board');
+function reset(){score=0; scoreEl.textContent=score; status.textContent='Ready.'; board.innerHTML=''; for(let i=1;i<=9;i++){ const b=document.createElement('button'); b.textContent='Tile '+i; b.onclick=()=>{ score++; scoreEl.textContent=score; b.textContent='✓'; b.disabled=true; status.textContent='You clicked tile '+i; }; board.appendChild(b);} }
+document.getElementById('startBtn').onclick=()=>{ status.textContent='Game running! Click tiles.'; if(!board.children.length) reset(); };
+document.getElementById('resetBtn').onclick=reset; reset();

@@ -1,0 +1,5 @@
+const quiz=[{q:'HTML stands for?',choices:['Hyper Text Markup Language','Home Tool Markup Language','Hyperlinks Text Mark'],a:0},{q:'Which one is a CSS property?',choices:['color','click()','push()'],a:0},{q:'Which keyword declares a constant in JS?',choices:['let','const','varr'],a:1}];
+let i=0,score=0; const qEl=document.getElementById('question'); const choices=document.getElementById('choices'); const feedback=document.getElementById('feedback'); const scoreEl=document.getElementById('score');
+function render(){ if(i>=quiz.length){ qEl.textContent='Quiz Complete!'; choices.innerHTML=''; feedback.textContent='Great job.'; return;} const item=quiz[i]; qEl.textContent=item.q; choices.innerHTML=item.choices.map((c,idx)=>`<button onclick="answer(${idx})">${c}</button>`).join(''); scoreEl.textContent=score; }
+function answer(idx){ if(idx===quiz[i].a){ score++; feedback.textContent='Correct!'; } else { feedback.textContent='Wrong!'; } i++; setTimeout(()=>{feedback.textContent=''; render();},400); }
+render();

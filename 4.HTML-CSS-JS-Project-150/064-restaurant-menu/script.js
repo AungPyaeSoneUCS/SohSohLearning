@@ -1,0 +1,4 @@
+const items=[{name:'Burger',price:5,cat:'food'},{name:'Pizza',price:8,cat:'food'},{name:'Pasta',price:7,cat:'food'},{name:'Coffee',price:2.5,cat:'drink'},{name:'Tea',price:1.5,cat:'drink'},{name:'Juice',price:2,cat:'drink'}];
+const menuEl=document.getElementById('menu'); const search=document.getElementById('search'); const category=document.getElementById('category');
+function render(){const q=search.value.toLowerCase(); const c=category.value; const filtered=items.filter(i=>(c==='all'||i.cat===c)&&i.name.toLowerCase().includes(q)); menuEl.innerHTML=filtered.map(i=>`<div class="panel"><h3>${i.name}</h3><p class="muted">${i.cat}</p><p class="total">$ ${i.price.toFixed(2)}</p></div>`).join('') || '<p class="muted">No items found.</p>';}
+search.oninput=render; category.onchange=render; render();
