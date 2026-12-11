@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Difference</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #1f2937; }
+    .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 20px; margin-top: 16px; }
+    button, input, select, textarea { padding: 8px 12px; margin: 4px 4px 4px 0; border-radius: 6px; border: 1px solid #d1d5db; }
+    button { background: #2563eb; color: white; border: none; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    pre { background: #111827; color: #e5e7eb; padding: 12px; border-radius: 8px; overflow-x: auto; white-space: pre-wrap; }
+    a { color: #2563eb; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <a href="../index.html">← Back to Index</a>
+  <h1>Date Difference (Days)</h1>
+  <div class="card">
+<input id="d1" type="date" value="2026-01-01"> <input id="d2" type="date" value="2026-12-31"> <button onclick="run()">Calculate</button><p id="output"></p><script>function run(){const d1=new Date(document.getElementById('d1').value); const d2=new Date(document.getElementById('d2').value); const diff=Math.abs(d2-d1); const days=Math.ceil(diff/(1000*60*60*24)); document.getElementById('output').innerText='Difference: '+days+' day(s)'; }</script>
+  </div>
+</body>
+</html>

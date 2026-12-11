@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS 150 Projects</title>
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --muted:#94a3b8; --text:#e5e7eb; --accent:#38bdf8; --border:#1f2937; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Arial, sans-serif; background: linear-gradient(180deg,#020617,#0f172a); color:var(--text); }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 40px 20px 60px; }
+    .hero { padding: 32px; border:1px solid var(--border); background: rgba(17,24,39,.8); border-radius: 20px; margin-bottom: 28px; }
+    h1 { margin:0 0 10px; font-size: 40px; }
+    p { color: var(--muted); }
+    .stats { display:flex; gap:16px; flex-wrap:wrap; margin-top:20px; }
+    .stat { background:#0b1220; border:1px solid var(--border); padding:12px 16px; border-radius:12px; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .group { background: rgba(17,24,39,.85); border:1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .group h2 { margin-top:0; font-size: 18px; color: #7dd3fc; }
+    ul { padding-left: 18px; margin:0; }
+    li { margin: 6px 0; }
+    a { color: #e5e7eb; text-decoration: none; }
+    a:hover { color: var(--accent); text-decoration: underline; }
+    .footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>JavaScript 150 Projects</h1>
+      <p>A collection of 150 beginner-friendly JavaScript examples and mini projects. Open any file to learn by doing.</p>
+      <div class="stats">
+        <div class="stat"><strong>150</strong> examples</div>
+        <div class="stat"><strong>15</strong> categories</div>
+        <div class="stat"><strong>Pure</strong> HTML, CSS, JS</div>
+      </div>
+    </div>
+    <div class="grid">
+      <section class="group">
+        <h2>01 Basics</h2>
+        <ul>
+        <li><a href="./01-Basics/001-hello-world.html">Hello World</a></li>
+        <li><a href="./01-Basics/002-variables.html">Variables</a></li>
+        <li><a href="./01-Basics/003-data-types.html">Data Types</a></li>
+        <li><a href="./01-Basics/004-comments.html">Comments</a></li>
+        <li><a href="./01-Basics/005-console-log.html">Console Log</a></li>
+        <li><a href="./01-Basics/006-prompt-confirm.html">Prompt and Confirm</a></li>
+        <li><a href="./01-Basics/007-string-concatenation.html">String Concatenation</a></li>
+        <li><a href="./01-Basics/008-basic-arithmetic.html">Basic Arithmetic</a></li>
+        <li><a href="./01-Basics/009-type-conversion.html">Type Conversion</a></li>
+        <li><a href="./01-Basics/010-let-const-scope.html">Let Const Scope</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>02 Operators Conditions</h2>
+        <ul>
+        <li><a href="./02-Operators-Conditions/011-comparison-operators.html">Comparison Operators</a></li>
+        <li><a href="./02-Operators-Conditions/012-logical-operators.html">Logical Operators</a></li>
+        <li><a href="./02-Operators-Conditions/013-if-statement.html">If Statement</a></li>
+        <li><a href="./02-Operators-Conditions/014-if-else.html">If Else</a></li>
+        <li><a href="./02-Operators-Conditions/015-else-if-grade.html">Else If Grade</a></li>
+        <li><a href="./02-Operators-Conditions/016-nested-if.html">Nested If</a></li>
+        <li><a href="./02-Operators-Conditions/017-switch-day.html">Switch Day</a></li>
+        <li><a href="./02-Operators-Conditions/018-ternary-operator.html">Ternary Operator</a></li>
+        <li><a href="./02-Operators-Conditions/019-nullish-coalescing.html">Nullish Coalescing</a></li>
+        <li><a href="./02-Operators-Conditions/020-truthy-falsy.html">Truthy Falsy</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>03 Loops</h2>
+        <ul>
+        <li><a href="./03-Loops/021-for-loop.html">For Loop</a></li>
+        <li><a href="./03-Loops/022-while-loop.html">While Loop</a></li>
+        <li><a href="./03-Loops/023-do-while.html">Do While</a></li>
+        <li><a href="./03-Loops/024-for-of.html">For Of</a></li>
+        <li><a href="./03-Loops/025-for-in.html">For In</a></li>
+        <li><a href="./03-Loops/026-break-continue.html">Break Continue</a></li>
+        <li><a href="./03-Loops/027-nested-loop.html">Nested Loop</a></li>
+        <li><a href="./03-Loops/028-multiplication-table.html">Multiplication Table</a></li>
+        <li><a href="./03-Loops/029-sum-1-to-n.html">Sum 1 to N</a></li>
+        <li><a href="./03-Loops/030-reverse-string.html">Reverse String</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>04 Functions</h2>
+        <ul>
+        <li><a href="./04-Functions/031-function-declaration.html">Function Declaration</a></li>
+        <li><a href="./04-Functions/032-parameters.html">Parameters</a></li>
+        <li><a href="./04-Functions/033-return-value.html">Return Value</a></li>
+        <li><a href="./04-Functions/034-default-params.html">Default Parameters</a></li>
+        <li><a href="./04-Functions/035-arrow-function.html">Arrow Function</a></li>
+        <li><a href="./04-Functions/036-function-expression.html">Function Expression</a></li>
+        <li><a href="./04-Functions/037-callback.html">Callback Function</a></li>
+        <li><a href="./04-Functions/038-scope.html">Scope</a></li>
+        <li><a href="./04-Functions/039-recursion-factorial.html">Recursion</a></li>
+        <li><a href="./04-Functions/040-iife.html">IIFE</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>05 Arrays</h2>
+        <ul>
+        <li><a href="./05-Arrays/041-array-basics.html">Array Basics</a></li>
+        <li><a href="./05-Arrays/042-push-pop.html">Push Pop</a></li>
+        <li><a href="./05-Arrays/043-shift-unshift.html">Shift Unshift</a></li>
+        <li><a href="./05-Arrays/044-array-loop.html">Array Loop</a></li>
+        <li><a href="./05-Arrays/045-map.html">Map</a></li>
+        <li><a href="./05-Arrays/046-filter.html">Filter</a></li>
+        <li><a href="./05-Arrays/047-reduce.html">Reduce</a></li>
+        <li><a href="./05-Arrays/048-find-includes.html">Find Includes</a></li>
+        <li><a href="./05-Arrays/049-sort.html">Sort</a></li>
+        <li><a href="./05-Arrays/050-spread-array.html">Spread Array</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>06 Strings</h2>
+        <ul>
+        <li><a href="./06-Strings/051-string-length.html">String Length</a></li>
+        <li><a href="./06-Strings/052-to-upper-lower.html">Upper Lower Case</a></li>
+        <li><a href="./06-Strings/053-trim.html">Trim</a></li>
+        <li><a href="./06-Strings/054-slice-substring.html">Slice Substring</a></li>
+        <li><a href="./06-Strings/055-replace.html">Replace</a></li>
+        <li><a href="./06-Strings/056-split-join.html">Split Join</a></li>
+        <li><a href="./06-Strings/057-includes-starts-ends.html">Includes StartsWith EndsWith</a></li>
+        <li><a href="./06-Strings/058-template-literals.html">Template Literals</a></li>
+        <li><a href="./06-Strings/059-charat-indexof.html">charAt indexOf</a></li>
+        <li><a href="./06-Strings/060-pad-repeat.html">Pad and Repeat</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>07 Objects</h2>
+        <ul>
+        <li><a href="./07-Objects/061-object-basics.html">Object Basics</a></li>
+        <li><a href="./07-Objects/062-object-method.html">Object Method</a></li>
+        <li><a href="./07-Objects/063-add-update-delete.html">Add Update Delete</a></li>
+        <li><a href="./07-Objects/064-object-keys-values.html">Keys Values Entries</a></li>
+        <li><a href="./07-Objects/065-nested-object.html">Nested Object</a></li>
+        <li><a href="./07-Objects/066-destructuring.html">Destructuring</a></li>
+        <li><a href="./07-Objects/067-spread-object.html">Spread Object</a></li>
+        <li><a href="./07-Objects/068-array-of-objects.html">Array of Objects</a></li>
+        <li><a href="./07-Objects/069-json-parse-stringify.html">JSON</a></li>
+        <li><a href="./07-Objects/070-constructor-function.html">Constructor Function</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>08 DOM</h2>
+        <ul>
+        <li><a href="./08-DOM/071-getelementbyid.html">getElementById</a></li>
+        <li><a href="./08-DOM/072-queryselector.html">querySelector</a></li>
+        <li><a href="./08-DOM/073-innerhtml-textcontent.html">innerHTML vs textContent</a></li>
+        <li><a href="./08-DOM/074-change-style.html">Change Style</a></li>
+        <li><a href="./08-DOM/075-create-element.html">Create Element</a></li>
+        <li><a href="./08-DOM/076-remove-element.html">Remove Element</a></li>
+        <li><a href="./08-DOM/077-set-attribute.html">Set Attribute</a></li>
+        <li><a href="./08-DOM/078-classlist-toggle.html">classList Toggle</a></li>
+        <li><a href="./08-DOM/079-dom-traversal.html">DOM Traversal</a></li>
+        <li><a href="./08-DOM/080-clone-node.html">Clone Node</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>09 Events</h2>
+        <ul>
+        <li><a href="./09-Events/081-onclick.html">Onclick</a></li>
+        <li><a href="./09-Events/082-onchange.html">Onchange</a></li>
+        <li><a href="./09-Events/083-input-event.html">Input Event</a></li>
+        <li><a href="./09-Events/084-mouseover-mouseout.html">Mouseover Mouseout</a></li>
+        <li><a href="./09-Events/085-keydown.html">Keydown</a></li>
+        <li><a href="./09-Events/086-submit-event.html">Submit Event</a></li>
+        <li><a href="./09-Events/087-event-target.html">Event Target</a></li>
+        <li><a href="./09-Events/088-dblclick.html">Double Click</a></li>
+        <li><a href="./09-Events/089-prevent-default.html">Prevent Default</a></li>
+        <li><a href="./09-Events/090-event-delegation.html">Event Delegation</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>10 Forms</h2>
+        <ul>
+        <li><a href="./10-Forms/091-form-values.html">Form Values</a></li>
+        <li><a href="./10-Forms/092-required-validation.html">Required Validation</a></li>
+        <li><a href="./10-Forms/093-email-validation.html">Email Validation</a></li>
+        <li><a href="./10-Forms/094-password-check.html">Password Check</a></li>
+        <li><a href="./10-Forms/095-radio-buttons.html">Radio Buttons</a></li>
+        <li><a href="./10-Forms/096-checkboxes.html">Checkboxes</a></li>
+        <li><a href="./10-Forms/097-select-dropdown.html">Select Dropdown</a></li>
+        <li><a href="./10-Forms/098-range-input.html">Range Input</a></li>
+        <li><a href="./10-Forms/099-disable-button.html">Disable Button</a></li>
+        <li><a href="./10-Forms/100-form-reset.html">Form Reset</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>11 Math Date</h2>
+        <ul>
+        <li><a href="./11-Math-Date/101-math-basic.html">Math Basics</a></li>
+        <li><a href="./11-Math-Date/102-random-number.html">Random Number</a></li>
+        <li><a href="./11-Math-Date/103-min-max.html">Min Max</a></li>
+        <li><a href="./11-Math-Date/104-abs-pow.html">Abs Pow</a></li>
+        <li><a href="./11-Math-Date/105-number-format.html">Number Format</a></li>
+        <li><a href="./11-Math-Date/106-current-date.html">Current Date</a></li>
+        <li><a href="./11-Math-Date/107-date-parts.html">Date Parts</a></li>
+        <li><a href="./11-Math-Date/108-date-format.html">Date Format</a></li>
+        <li><a href="./11-Math-Date/109-time-difference.html">Time Difference</a></li>
+        <li><a href="./11-Math-Date/110-countdown-simple.html">Simple Countdown</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>12 Time Storage</h2>
+        <ul>
+        <li><a href="./12-Time-Storage/111-settimeout.html">setTimeout</a></li>
+        <li><a href="./12-Time-Storage/112-setinterval.html">setInterval</a></li>
+        <li><a href="./12-Time-Storage/113-digital-clock.html">Digital Clock</a></li>
+        <li><a href="./12-Time-Storage/114-stopwatch.html">Stopwatch</a></li>
+        <li><a href="./12-Time-Storage/115-localstorage-set-get.html">localStorage Set Get</a></li>
+        <li><a href="./12-Time-Storage/116-localstorage-object.html">localStorage Object</a></li>
+        <li><a href="./12-Time-Storage/117-sessionstorage.html">sessionStorage</a></li>
+        <li><a href="./12-Time-Storage/118-window-size.html">Window Size</a></li>
+        <li><a href="./12-Time-Storage/119-scroll-position.html">Scroll Position</a></li>
+        <li><a href="./12-Time-Storage/120-online-offline.html">Online Offline</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>13 ES6 Modern JS</h2>
+        <ul>
+        <li><a href="./13-ES6-Modern-JS/121-template-literals.html">Template Literals</a></li>
+        <li><a href="./13-ES6-Modern-JS/122-destructuring-array.html">Array Destructuring</a></li>
+        <li><a href="./13-ES6-Modern-JS/123-destructuring-object.html">Object Destructuring</a></li>
+        <li><a href="./13-ES6-Modern-JS/124-spread-operator.html">Spread Operator</a></li>
+        <li><a href="./13-ES6-Modern-JS/125-rest-parameters.html">Rest Parameters</a></li>
+        <li><a href="./13-ES6-Modern-JS/126-default-values.html">Default Values</a></li>
+        <li><a href="./13-ES6-Modern-JS/127-optional-chaining.html">Optional Chaining</a></li>
+        <li><a href="./13-ES6-Modern-JS/128-map-object.html">Map Object</a></li>
+        <li><a href="./13-ES6-Modern-JS/129-set-object.html">Set Object</a></li>
+        <li><a href="./13-ES6-Modern-JS/130-modules-note.html">Modules Note</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>14 Async JSON API</h2>
+        <ul>
+        <li><a href="./14-Async-JSON-API/131-json-stringify.html">JSON Stringify</a></li>
+        <li><a href="./14-Async-JSON-API/132-json-parse.html">JSON Parse</a></li>
+        <li><a href="./14-Async-JSON-API/133-promise-basic.html">Promise Basic</a></li>
+        <li><a href="./14-Async-JSON-API/134-async-await.html">Async Await</a></li>
+        <li><a href="./14-Async-JSON-API/135-fetch-local-data.html">Fetch Local Data</a></li>
+        <li><a href="./14-Async-JSON-API/136-fetch-api.html">Fetch API</a></li>
+        <li><a href="./14-Async-JSON-API/137-try-catch-async.html">Try Catch Async</a></li>
+        <li><a href="./14-Async-JSON-API/138-loading-state.html">Loading State</a></li>
+        <li><a href="./14-Async-JSON-API/139-search-filter.html">Search Filter</a></li>
+        <li><a href="./14-Async-JSON-API/140-sort-table.html">Sort Table</a></li>
+        </ul>
+      </section>
+      <section class="group">
+        <h2>15 Mini Projects</h2>
+        <ul>
+        <li><a href="./15-Mini-Projects/141-counter.html">Counter</a></li>
+        <li><a href="./15-Mini-Projects/142-todo-list.html">Todo List</a></li>
+        <li><a href="./15-Mini-Projects/143-calculator.html">Calculator</a></li>
+        <li><a href="./15-Mini-Projects/144-temperature-converter.html">Temperature Converter</a></li>
+        <li><a href="./15-Mini-Projects/145-bmi-calculator.html">BMI Calculator</a></li>
+        <li><a href="./15-Mini-Projects/146-quote-generator.html">Quote Generator</a></li>
+        <li><a href="./15-Mini-Projects/147-color-changer.html">Color Changer</a></li>
+        <li><a href="./15-Mini-Projects/148-character-counter.html">Character Counter</a></li>
+        <li><a href="./15-Mini-Projects/149-password-generator.html">Password Generator</a></li>
+        <li><a href="./15-Mini-Projects/150-quiz-app.html">Quiz App</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="footer">Tip: run a local server or open files directly in your browser.</p>
+  </div>
+</body>
+</html>

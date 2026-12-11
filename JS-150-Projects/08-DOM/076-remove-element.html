@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remove Element</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #1f2937; }
+    .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 20px; margin-top: 16px; }
+    button, input, select, textarea { padding: 8px 12px; margin: 4px 4px 4px 0; border-radius: 6px; border: 1px solid #d1d5db; }
+    button { background: #2563eb; color: white; border: none; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    pre { background: #111827; color: #e5e7eb; padding: 12px; border-radius: 8px; overflow-x: auto; white-space: pre-wrap; }
+    a { color: #2563eb; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <a href="../index.html">← Back to Index</a>
+  <h1>Remove Element</h1>
+  <div class="card">
+<ul id="list"><li>Apple <button onclick="this.parentElement.remove()">Remove</button></li><li>Banana <button onclick="this.parentElement.remove()">Remove</button></li><li>Mango <button onclick="this.parentElement.remove()">Remove</button></li></ul>
+  </div>
+</body>
+</html>
