@@ -1,19 +1,14 @@
 # HTML Topic 24: Mini Project: Personal Profile Page
 
 ## Objective
-- Understand the key ideas of **Mini Project: Personal Profile Page**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Mini Project: Personal Profile Page.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers mini project: personal profile page in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Mini Project: Personal Profile Page
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- Combine headings, image, links, list, and form.
+- Use semantic structure.
+- Keep content clear and accessible.
 
 ## Example
 ```html
@@ -21,28 +16,32 @@ This topic covers mini project: personal profile page in HTML. Focus on understa
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mini Project: Personal Profile Page Example</title>
+  <title>My Profile</title>
 </head>
 <body>
-  <h1>Mini Project: Personal Profile Page</h1>
-  <p>This is a simple HTML example for mini project: personal profile page.</p>
+  <header><h1>Aung Aung</h1><p>Web Learner</p></header>
+  <main>
+    <img src="https://via.placeholder.com/150" alt="Profile photo">
+    <h2>Skills</h2>
+    <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    <p><a href="mailto:test@example.com">Contact Me</a></p>
+  </main>
 </body>
 </html>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **Mini Project: Personal Profile Page** and save it as your practice file.
+- Build your own personal profile page using learned HTML tags.
 
 ## Summary
-- Mini Project: Personal Profile Page is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+Mini Project: Personal Profile Page is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [HTML Best Practices](./Topic-23-html-best-practices.md)
 - Next: (none)
+- HTML Version: [Topic-24-mini-project-personal-profile-page.html](./Topic-24-mini-project-personal-profile-page.html)

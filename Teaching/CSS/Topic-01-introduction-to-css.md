@@ -1,55 +1,33 @@
 # CSS Topic 01: Introduction to CSS
 
 ## Objective
-- Understand the key ideas of **Introduction to CSS**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Introduction to CSS.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers introduction to css in CSS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Introduction to CSS
-- Why it matters: helps you build better web page design.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In CSS, test styles in the browser and keep your rules organized and reusable.
+## Key Points
+- CSS styles HTML elements.
+- It controls color, layout, fonts, and spacing.
+- CSS can be inline, internal, or external.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Introduction to CSS Example</title>
-  <style>
-    body { font-family: Arial, sans-serif; padding: 20px; background: #f5f7fb; }
-    .box { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
-    h1 { color: #2563eb; }
-  </style>
-</head>
-<body>
-  <div class="box">
-    <h1>Introduction to CSS</h1>
-    <p>This is a simple CSS example for introduction to css.</p>
-  </div>
-</body>
-</html>
+```css
+body { font-family: Arial, sans-serif; background: #f5f7fb; }
+h1 { color: #2563eb; }
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small CSS example focused on **Introduction to CSS** and save it as your practice file.
+- Create a page and style body and h1 using external CSS.
 
 ## Summary
-- Introduction to CSS is an important step in learning CSS.
-- Practice is the best way to remember this topic.
+Introduction to CSS is a core CSS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: (none)
 - Next: [CSS Selectors](./Topic-02-css-selectors.md)
+- HTML Version: [Topic-01-introduction-to-css.html](./Topic-01-introduction-to-css.html)

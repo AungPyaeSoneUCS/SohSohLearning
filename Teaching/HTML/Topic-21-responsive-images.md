@@ -1,48 +1,37 @@
 # HTML Topic 21: Responsive Images
 
 ## Objective
-- Understand the key ideas of **Responsive Images**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Responsive Images.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers responsive images in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Responsive Images
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- Use CSS max-width:100% for fluid images.
+- srcset/picture can serve different sizes.
+- Responsive images improve performance.
 
 ## Example
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Images Example</title>
-</head>
-<body>
-  <h1>Responsive Images</h1>
-  <p>This is a simple HTML example for responsive images.</p>
-</body>
-</html>
+<img src="https://via.placeholder.com/800x400" alt="Responsive" style="max-width:100%;height:auto;">
+
+<picture>
+  <source media="(min-width: 800px)" srcset="https://via.placeholder.com/800x300">
+  <img src="https://via.placeholder.com/400x250" alt="Responsive sample">
+</picture>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **Responsive Images** and save it as your practice file.
+- Make an image responsive using CSS and picture/srcset.
 
 ## Summary
-- Responsive Images is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+Responsive Images is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Canvas and SVG Basics](./Topic-20-canvas-and-svg-basics.md)
 - Next: [Favicons and Page Icons](./Topic-22-favicons-and-page-icons.md)
+- HTML Version: [Topic-21-responsive-images.html](./Topic-21-responsive-images.html)

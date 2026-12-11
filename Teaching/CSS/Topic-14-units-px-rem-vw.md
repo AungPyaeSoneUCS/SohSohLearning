@@ -1,55 +1,34 @@
 # CSS Topic 14: Units (px, %, rem, vw)
 
 ## Objective
-- Understand the key ideas of **Units (px, %, rem, vw)**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Units (px, %, rem, vw).
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers units (px, %, rem, vw) in CSS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Units (px, %, rem, vw)
-- Why it matters: helps you build better web page design.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In CSS, test styles in the browser and keep your rules organized and reusable.
+## Key Points
+- px is fixed; % is relative to parent.
+- rem is relative to root font size.
+- vw/vh relate to viewport size.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Units (px, %, rem, vw) Example</title>
-  <style>
-    body { font-family: Arial, sans-serif; padding: 20px; background: #f5f7fb; }
-    .box { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
-    h1 { color: #2563eb; }
-  </style>
-</head>
-<body>
-  <div class="box">
-    <h1>Units (px, %, rem, vw)</h1>
-    <p>This is a simple CSS example for units (px, %, rem, vw).</p>
-  </div>
-</body>
-</html>
+```css
+h1 { font-size: 2rem; }
+.container { width: 90%; max-width: 1000px; }
+.hero { min-height: 60vh; }
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small CSS example focused on **Units (px, %, rem, vw)** and save it as your practice file.
+- Use rem, %, and vh in a simple layout.
 
 ## Summary
-- Units (px, %, rem, vw) is an important step in learning CSS.
-- Practice is the best way to remember this topic.
+Units (px, %, rem, vw) is a core CSS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Responsive Design and Media Queries](./Topic-13-responsive-design-and-media-queries.md)
 - Next: [CSS Variables](./Topic-15-css-variables.md)
+- HTML Version: [Topic-14-units-px-rem-vw.html](./Topic-14-units-px-rem-vw.html)

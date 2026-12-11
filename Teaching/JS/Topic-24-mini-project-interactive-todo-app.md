@@ -1,55 +1,35 @@
 # JS Topic 24: Mini Project: Interactive Todo App
 
 ## Objective
-- Understand the key ideas of **Mini Project: Interactive Todo App**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Mini Project: Interactive Todo App.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers mini project: interactive todo app in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Mini Project: Interactive Todo App
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Combine DOM, events, arrays, and rendering.
+- Allow add/delete/toggle tasks.
+- Store tasks in localStorage (bonus).
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mini Project: Interactive Todo App Example</title>
-</head>
-<body>
-  <h1>Mini Project: Interactive Todo App</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Mini Project: Interactive Todo App example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+const tasks = [];
+function addTask(text){ tasks.push({text, done:false}); }
+function toggleTask(i){ tasks[i].done = !tasks[i].done; }
+// Render tasks to the DOM and connect input/button events.
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Mini Project: Interactive Todo App** and save it as your practice file.
+- Build a working todo app with add, complete, and delete.
 
 ## Summary
-- Mini Project: Interactive Todo App is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Mini Project: Interactive Todo App is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Debugging and Best Practices](./Topic-23-debugging-and-best-practices.md)
 - Next: (none)
+- HTML Version: [Topic-24-mini-project-interactive-todo-app.html](./Topic-24-mini-project-interactive-todo-app.html)

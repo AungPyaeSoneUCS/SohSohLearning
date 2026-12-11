@@ -1,48 +1,36 @@
 # HTML Topic 05: Links and Anchors
 
 ## Objective
-- Understand the key ideas of **Links and Anchors**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Links and Anchors.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers links and anchors in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Links and Anchors
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- <a> creates hyperlinks.
+- href sets the destination URL.
+- Use target="_blank" and rel="noopener noreferrer" for new tabs.
 
 ## Example
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Links and Anchors Example</title>
-</head>
-<body>
-  <h1>Links and Anchors</h1>
-  <p>This is a simple HTML example for links and anchors.</p>
-</body>
-</html>
+<a href="https://developer.mozilla.org/">Visit MDN</a>
+<br>
+<a href="about.html">About Page</a>
+<br>
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">Open Example</a>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **Links and Anchors** and save it as your practice file.
+- Create 3 links: external, internal, and new-tab link.
 
 ## Summary
-- Links and Anchors is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+Links and Anchors is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Text Formatting](./Topic-04-text-formatting.md)
 - Next: [Images and Alt Text](./Topic-06-images-and-alt-text.md)
+- HTML Version: [Topic-05-links-and-anchors.html](./Topic-05-links-and-anchors.html)

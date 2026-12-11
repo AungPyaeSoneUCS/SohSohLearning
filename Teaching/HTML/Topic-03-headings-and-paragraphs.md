@@ -1,48 +1,35 @@
 # HTML Topic 03: Headings and Paragraphs
 
 ## Objective
-- Understand the key ideas of **Headings and Paragraphs**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Headings and Paragraphs.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers headings and paragraphs in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Headings and Paragraphs
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- Headings range from <h1> to <h6>.
+- <p> defines paragraphs.
+- Use headings in order for good structure.
 
 ## Example
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Headings and Paragraphs Example</title>
-</head>
-<body>
-  <h1>Headings and Paragraphs</h1>
-  <p>This is a simple HTML example for headings and paragraphs.</p>
-</body>
-</html>
+<h1>Main Title</h1>
+<h2>Section Title</h2>
+<p>This is a paragraph of text.</p>
+<p>This is another paragraph.</p>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **Headings and Paragraphs** and save it as your practice file.
+- Create a page using h1-h3 and two paragraphs.
 
 ## Summary
-- Headings and Paragraphs is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+Headings and Paragraphs is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [HTML Document Structure](./Topic-02-html-document-structure.md)
 - Next: [Text Formatting](./Topic-04-text-formatting.md)
+- HTML Version: [Topic-03-headings-and-paragraphs.html](./Topic-03-headings-and-paragraphs.html)

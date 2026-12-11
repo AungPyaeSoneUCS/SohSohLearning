@@ -1,55 +1,35 @@
 # JS Topic 11: DOM Manipulation
 
 ## Objective
-- Understand the key ideas of **DOM Manipulation**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand DOM Manipulation.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers dom manipulation in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: DOM Manipulation
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Change text with textContent.
+- Change HTML with innerHTML (carefully).
+- Change styles/classes/attributes.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DOM Manipulation Example</title>
-</head>
-<body>
-  <h1>DOM Manipulation</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'DOM Manipulation example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+const el = document.getElementById('msg');
+el.textContent = 'Updated text';
+el.style.color = 'green';
+el.classList.add('active');
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **DOM Manipulation** and save it as your practice file.
+- Change text and style of an element using JS.
 
 ## Summary
-- DOM Manipulation is an important step in learning JS.
-- Practice is the best way to remember this topic.
+DOM Manipulation is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [DOM Selection](./Topic-10-dom-selection.md)
 - Next: [Events](./Topic-12-events.md)
+- HTML Version: [Topic-11-dom-manipulation.html](./Topic-11-dom-manipulation.html)

@@ -1,55 +1,35 @@
 # JS Topic 15: String and Number Methods
 
 ## Objective
-- Understand the key ideas of **String and Number Methods**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand String and Number Methods.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers string and number methods in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: String and Number Methods
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Useful string methods: trim, toLowerCase, includes, slice.
+- Useful number methods: toFixed, Number(), parseInt().
+- Methods help clean and format data.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>String and Number Methods Example</title>
-</head>
-<body>
-  <h1>String and Number Methods</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'String and Number Methods example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+const s = '  Hello World  ';
+console.log(s.trim().toLowerCase());
+console.log(s.includes('World'));
+console.log((12.3456).toFixed(2));
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **String and Number Methods** and save it as your practice file.
+- Clean a string and format a number.
 
 ## Summary
-- String and Number Methods is an important step in learning JS.
-- Practice is the best way to remember this topic.
+String and Number Methods is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Arrays Methods (map/filter/reduce)](./Topic-14-arrays-methods-map-filter-reduce.md)
 - Next: [Date and Time](./Topic-16-date-and-time.md)
+- HTML Version: [Topic-15-string-and-number-methods.html](./Topic-15-string-and-number-methods.html)

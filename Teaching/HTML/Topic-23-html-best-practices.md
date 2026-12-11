@@ -1,48 +1,38 @@
 # HTML Topic 23: HTML Best Practices
 
 ## Objective
-- Understand the key ideas of **HTML Best Practices**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand HTML Best Practices.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers html best practices in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: HTML Best Practices
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- Write clean, indented, readable code.
+- Use semantic tags and valid attributes.
+- Test accessibility and responsiveness.
 
 ## Example
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HTML Best Practices Example</title>
-</head>
-<body>
-  <h1>HTML Best Practices</h1>
-  <p>This is a simple HTML example for html best practices.</p>
-</body>
-</html>
+<!-- Good practice example -->
+<main>
+  <section>
+    <h1>Clean HTML</h1>
+    <p>Use semantic, readable, and accessible markup.</p>
+  </section>
+</main>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **HTML Best Practices** and save it as your practice file.
+- Refactor a messy HTML snippet into clean semantic HTML.
 
 ## Summary
-- HTML Best Practices is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+HTML Best Practices is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Favicons and Page Icons](./Topic-22-favicons-and-page-icons.md)
 - Next: [Mini Project: Personal Profile Page](./Topic-24-mini-project-personal-profile-page.md)
+- HTML Version: [Topic-23-html-best-practices.html](./Topic-23-html-best-practices.html)

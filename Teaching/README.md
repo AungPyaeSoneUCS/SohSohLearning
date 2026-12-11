@@ -1,23 +1,22 @@
-﻿# Teaching Materials
+# Teaching Materials
 
 This folder contains teaching lessons for **HTML**, **CSS**, and **JavaScript**.
 
 ## Structure
-
-- HTML/ - 24 topics
-- CSS/ - 24 topics
-- JS/ - 24 topics
+- `HTML/` - 24 topics (HTML + MD)
+- `CSS/` - 24 topics (HTML + MD)
+- `JS/` - 24 topics (HTML + MD)
 
 Each topic includes:
 - Objective
-- Lesson / key points
+- Key points
 - Example
 - Practice
 - Mini task
 - Summary
+- Navigation (Previous/Next)
 
 ## Start Here
-
-- [HTML Topic 01](./HTML/Topic-01-introduction-to-html.md)
-- [CSS Topic 01](./CSS/Topic-01-introduction-to-css.md)
-- [JS Topic 01](./JS/Topic-01-introduction-to-javascript.md)
+- [HTML Index](./HTML/index.html)
+- [CSS Index](./CSS/index.html)
+- [JS Index](./JS/index.html)

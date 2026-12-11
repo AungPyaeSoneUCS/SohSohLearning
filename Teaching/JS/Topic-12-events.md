@@ -1,55 +1,34 @@
 # JS Topic 12: Events
 
 ## Objective
-- Understand the key ideas of **Events**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Events.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers events in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Events
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Events respond to user actions (click, input, submit).
+- Use addEventListener.
+- Event handlers make pages interactive.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Events Example</title>
-</head>
-<body>
-  <h1>Events</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Events example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+document.getElementById('btn').addEventListener('click', () => {
+  alert('Button clicked!');
+});
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Events** and save it as your practice file.
+- Handle a click event and an input event.
 
 ## Summary
-- Events is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Events is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [DOM Manipulation](./Topic-11-dom-manipulation.md)
 - Next: [Forms and Input Handling](./Topic-13-forms-and-input-handling.md)
+- HTML Version: [Topic-12-events.html](./Topic-12-events.html)

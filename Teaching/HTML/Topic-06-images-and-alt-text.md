@@ -1,48 +1,33 @@
 # HTML Topic 06: Images and Alt Text
 
 ## Objective
-- Understand the key ideas of **Images and Alt Text**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Images and Alt Text.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers images and alt text in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Images and Alt Text
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- <img> embeds images.
+- alt text describes the image for accessibility.
+- width/height help layout stability.
 
 ## Example
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Images and Alt Text Example</title>
-</head>
-<body>
-  <h1>Images and Alt Text</h1>
-  <p>This is a simple HTML example for images and alt text.</p>
-</body>
-</html>
+<img src="https://via.placeholder.com/400x220" alt="Placeholder landscape image" width="400" height="220">
+<p>Always include meaningful alt text.</p>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **Images and Alt Text** and save it as your practice file.
+- Add an image with proper alt text and size attributes.
 
 ## Summary
-- Images and Alt Text is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+Images and Alt Text is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Links and Anchors](./Topic-05-links-and-anchors.md)
 - Next: [Lists (Ordered/Unordered)](./Topic-07-lists-ordered-unordered.md)
+- HTML Version: [Topic-06-images-and-alt-text.html](./Topic-06-images-and-alt-text.html)

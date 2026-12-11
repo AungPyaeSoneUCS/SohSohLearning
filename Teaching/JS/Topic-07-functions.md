@@ -1,55 +1,37 @@
 # JS Topic 07: Functions
 
 ## Objective
-- Understand the key ideas of **Functions**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Functions.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers functions in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Functions
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Functions group reusable logic.
+- They can take parameters and return values.
+- Arrow functions are a modern syntax.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Functions Example</title>
-</head>
-<body>
-  <h1>Functions</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Functions example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+function greet(name){
+  return 'Hello, ' + name;
+}
+const add = (a,b) => a + b;
+console.log(greet('Aung'));
+console.log(add(2,3));
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Functions** and save it as your practice file.
+- Create a function that returns a greeting.
 
 ## Summary
-- Functions is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Functions is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Loops (for/while)](./Topic-06-loops-for-while.md)
 - Next: [Arrays](./Topic-08-arrays.md)
+- HTML Version: [Topic-07-functions.html](./Topic-07-functions.html)

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Topic 11 - Attributes</title>
+  <style>
+    :root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--primary:#2563eb;--border:#e5e7eb}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    .header{background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;padding:32px 20px;text-align:center}
+    .header h1{margin:0;font-size:clamp(24px,4vw,38px)} .header p{margin:8px 0 0;opacity:.95}
+    .container{max-width:980px;margin:28px auto;padding:0 18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 10px 28px rgba(15,23,42,.05)}
+    h2{margin-top:0;color:#111827} ul,ol{padding-left:22px}
+    pre{background:#0f172a;color:#e5e7eb;padding:16px;border-radius:12px;overflow:auto;line-height:1.5}
+    code{font-family:Consolas,monospace}
+    .nav{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;font-weight:600}
+    .btn.secondary{background:#64748b} .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <p>HTML Teaching • Topic 11 / 24</p>
+    <h1>Attributes</h1>
+    <p>Learn Attributes with a clear explanation and example.</p>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Objective</h2>
+      <ul>
+        <li>Understand Attributes.</li>
+        <li>Learn the key concepts and syntax.</li>
+        <li>Practice with a working example.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Key Points</h2>
+      <ul>
+        <li>Attributes provide extra information about elements.</li>
+        <li>Common attributes: id, class, src, href, alt, type, value.</li>
+        <li>Boolean attributes like disabled/checked work by presence.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Example</h2>
+      <pre><code>&lt;input type="text" id="username" class="field" placeholder="Username" required&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;img src="https://via.placeholder.com/120" alt="Avatar" width="120" height="120"&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;button type="button" disabled&gt;Disabled&lt;/button&gt;</code></pre>
+    </section>
+    <section class="card">
+      <h2>Practice</h2>
+      <ol>
+        <li>Type the example yourself.</li>
+        <li>Modify it and observe the result.</li>
+        <li>Explain the concept in your own words.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>Mini Task</h2>
+      <p>Use id, class, placeholder, required, and disabled in a form.</p>
+    </section>
+    <section class="card">
+      <h2>Summary</h2>
+      <p>Attributes is a core HTML topic. Master it by practicing small examples.</p>
+    </section>
+    <section class="card">
+      <h2>Navigation</h2>
+      <div class="nav">
+        <a class="btn secondary" href="Topic-10-semantic-html.html">Previous: Semantic HTML</a>
+        <a class="btn" href="Topic-12-audio-and-video.html">Next: Audio and Video</a>
+        <a class="btn secondary" href="Topic-11-attributes.md">Markdown Version</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

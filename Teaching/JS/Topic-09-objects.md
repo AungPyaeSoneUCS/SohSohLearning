@@ -1,55 +1,35 @@
 # JS Topic 09: Objects
 
 ## Objective
-- Understand the key ideas of **Objects**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Objects.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers objects in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Objects
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Objects store key-value pairs.
+- Access with dot or bracket notation.
+- Useful for structured data.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Objects Example</title>
-</head>
-<body>
-  <h1>Objects</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Objects example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+const user = { name: 'Aung', age: 20, skill: 'JS' };
+console.log(user.name);
+user.age = 21;
+console.log(user['skill']);
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Objects** and save it as your practice file.
+- Create an object and update one property.
 
 ## Summary
-- Objects is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Objects is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Arrays](./Topic-08-arrays.md)
 - Next: [DOM Selection](./Topic-10-dom-selection.md)
+- HTML Version: [Topic-09-objects.html](./Topic-09-objects.html)

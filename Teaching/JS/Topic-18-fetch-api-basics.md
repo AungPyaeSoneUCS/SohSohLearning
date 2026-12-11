@@ -1,55 +1,35 @@
 # JS Topic 18: Fetch API Basics
 
 ## Objective
-- Understand the key ideas of **Fetch API Basics**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Fetch API Basics.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers fetch api basics in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Fetch API Basics
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- fetch() requests data from URLs/APIs.
+- It returns a Promise.
+- Handle success and errors.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fetch API Basics Example</title>
-</head>
-<body>
-  <h1>Fetch API Basics</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Fetch API Basics example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+fetch('https://jsonplaceholder.typicode.com/posts/1')
+  .then(res => res.json())
+  .then(data => console.log(data))
+  .catch(err => console.error(err));
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Fetch API Basics** and save it as your practice file.
+- Fetch sample data and display one field.
 
 ## Summary
-- Fetch API Basics is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Fetch API Basics is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Local Storage](./Topic-17-local-storage.md)
 - Next: [Error Handling (try/catch)](./Topic-19-error-handling-try-catch.md)
+- HTML Version: [Topic-18-fetch-api-basics.html](./Topic-18-fetch-api-basics.html)

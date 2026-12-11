@@ -1,48 +1,38 @@
 # HTML Topic 17: Accessibility Basics
 
 ## Objective
-- Understand the key ideas of **Accessibility Basics**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Accessibility Basics.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers accessibility basics in HTML. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Accessibility Basics
-- Why it matters: helps you build better web page structure.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In HTML, always write clean structure first, then improve semantics and accessibility.
+## Key Points
+- Use semantic elements and labels.
+- Provide alt text for images.
+- Ensure keyboard and screen-reader friendliness.
 
 ## Example
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accessibility Basics Example</title>
-</head>
-<body>
-  <h1>Accessibility Basics</h1>
-  <p>This is a simple HTML example for accessibility basics.</p>
-</body>
-</html>
+<img src="profile.jpg" alt="Profile photo of Aung Aung">
+
+<form>
+  <label for="email">Email</label>
+  <input id="email" type="email" aria-required="true">
+  <button type="submit">Subscribe</button>
+</form>
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small HTML example focused on **Accessibility Basics** and save it as your practice file.
+- Improve a form/image snippet with accessibility attributes.
 
 ## Summary
-- Accessibility Basics is an important step in learning HTML.
-- Practice is the best way to remember this topic.
+Accessibility Basics is a core HTML topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Meta Tags and SEO Basics](./Topic-16-meta-tags-and-seo-basics.md)
 - Next: [Forms Validation Attributes](./Topic-18-forms-validation-attributes.md)
+- HTML Version: [Topic-17-accessibility-basics.html](./Topic-17-accessibility-basics.html)

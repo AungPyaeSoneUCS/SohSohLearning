@@ -1,55 +1,34 @@
 # JS Topic 17: Local Storage
 
 ## Objective
-- Understand the key ideas of **Local Storage**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Local Storage.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers local storage in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Local Storage
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- localStorage stores data in the browser.
+- Data persists after refresh.
+- Store strings; use JSON for objects.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Local Storage Example</title>
-</head>
-<body>
-  <h1>Local Storage</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Local Storage example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+localStorage.setItem('name','Aung');
+const name = localStorage.getItem('name');
+console.log(name);
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Local Storage** and save it as your practice file.
+- Save and load a value using localStorage.
 
 ## Summary
-- Local Storage is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Local Storage is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [Date and Time](./Topic-16-date-and-time.md)
 - Next: [Fetch API Basics](./Topic-18-fetch-api-basics.md)
+- HTML Version: [Topic-17-local-storage.html](./Topic-17-local-storage.html)

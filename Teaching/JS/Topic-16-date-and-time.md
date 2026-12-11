@@ -1,55 +1,34 @@
 # JS Topic 16: Date and Time
 
 ## Objective
-- Understand the key ideas of **Date and Time**.
-- Practice with a small example.
-- Apply the concept in a mini task.
+- Understand Date and Time.
+- Learn the key concepts and syntax.
+- Practice with a working example.
 
-## Lesson
-This topic covers date and time in JS. Focus on understanding the purpose, the basic syntax, and when to use it.
-
-### Key Points
-- What it is: Date and Time
-- Why it matters: helps you build better interactive web behavior.
-- How to use it: start with a simple example, then expand.
-
-> Tip: In JavaScript, test your code in the browser console and use clear variable/function names.
+## Key Points
+- Date object handles dates/times.
+- You can get year, month, day, hours, etc.
+- Format for display as needed.
 
 ## Example
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Date and Time Example</title>
-</head>
-<body>
-  <h1>Date and Time</h1>
-  <button id="btn">Click Me</button>
-  <p id="output"></p>
-
-  <script>
-    document.getElementById('btn').addEventListener('click', function () {
-      document.getElementById('output').textContent = 'Date and Time example is working!';
-    });
-  </script>
-</body>
-</html>
+```javascript
+const now = new Date();
+console.log(now.toLocaleString());
+console.log(now.getFullYear(), now.getMonth()+1, now.getDate());
 ```
 
 ## Practice
-1. Recreate the example yourself.
-2. Change one value/style/logic and observe the result.
-3. Write 3 short notes about what you learned.
+1. Type the example yourself.
+2. Modify it and observe the result.
+3. Explain the concept in your own words.
 
 ## Mini Task
-- Build a small JS example focused on **Date and Time** and save it as your practice file.
+- Display the current date and time on a page.
 
 ## Summary
-- Date and Time is an important step in learning JS.
-- Practice is the best way to remember this topic.
+Date and Time is a core JS topic. Master it by practicing small examples.
 
 ## Navigation
 - Previous: [String and Number Methods](./Topic-15-string-and-number-methods.md)
 - Next: [Local Storage](./Topic-17-local-storage.md)
+- HTML Version: [Topic-16-date-and-time.html](./Topic-16-date-and-time.html)
