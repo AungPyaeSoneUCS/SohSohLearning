@@ -4,29 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CSS Topic 06 - Display and Position</title>
-  <style>
-    :root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--primary:#2563eb;--border:#e5e7eb}
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
-    .header{background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;padding:32px 20px;text-align:center}
-    .header h1{margin:0;font-size:clamp(24px,4vw,38px)} .header p{margin:8px 0 0;opacity:.95}
-    .container{max-width:980px;margin:28px auto;padding:0 18px}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 10px 28px rgba(15,23,42,.05)}
-    h2{margin-top:0;color:#111827} ul,ol{padding-left:22px}
-    pre{background:#0f172a;color:#e5e7eb;padding:16px;border-radius:12px;overflow:auto;line-height:1.5}
-    code{font-family:Consolas,monospace}
-    .nav{display:flex;gap:12px;flex-wrap:wrap}
-    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;font-weight:600}
-    .btn.secondary{background:#64748b} .muted{color:var(--muted)}
-  </style>
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="header">
-    <p>CSS Teaching • Topic 06 / 24</p>
-    <h1>Display and Position</h1>
-    <p>Learn Display and Position with a clear explanation and example.</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="badge">CSS Teaching • Topic 06 / 24</span>
+      <h1>Display and Position</h1>
+      <p>Learn Display and Position with a clear explanation and example.</p>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn secondary" type="button" aria-pressed="false">🌙 Dark Mode</button>
+        <a class="btn secondary" href="./index.html">Back to CSS Index</a>
+        <a class="btn secondary" href="../../index.html">Root Home</a>
+      </div>
+    </div>
   </header>
   <main class="container">
-    <section class="card">
+    <section class="card reveal">
       <h2>Objective</h2>
       <ul>
         <li>Understand Display and Position.</li>
@@ -34,7 +28,7 @@
         <li>Practice with a working example.</li>
       </ul>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Key Points</h2>
       <ul>
         <li>display controls layout behavior (block, inline, flex, grid).</li>
@@ -42,13 +36,13 @@
         <li>Use position carefully.</li>
       </ul>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Example</h2>
       <pre><code>.badge { display: inline-block; padding: 6px 10px; background: #dbeafe; }
 .box { position: relative; }
 .tag { position: absolute; top: 10px; right: 10px; }</code></pre>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Practice</h2>
       <ol>
         <li>Type the example yourself.</li>
@@ -56,22 +50,24 @@
         <li>Explain the concept in your own words.</li>
       </ol>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Mini Task</h2>
       <p>Create a relative container with an absolute-position badge.</p>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Summary</h2>
       <p>Display and Position is a core CSS topic. Master it by practicing small examples.</p>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Navigation</h2>
       <div class="nav">
-        <a class="btn secondary" href="Topic-05-typography-and-fonts.html">Previous: Typography and Fonts</a>
-        <a class="btn" href="Topic-07-flexbox-basics.html">Next: Flexbox Basics</a>
-        <a class="btn secondary" href="Topic-06-display-and-position.md">Markdown Version</a>
+        <a class="btn secondary" href="Topic-05-typography-and-fonts.html">← Previous: Typography and Fonts</a>
+        <a class="btn" href="Topic-07-flexbox-basics.html">Next: Flexbox Basics →</a>
+        <a class="btn ghost" href="Topic-06-display-and-position.md">Markdown Version</a>
       </div>
     </section>
   </main>
+  <footer class="footer-note">SohSohLearning Teaching • CSS Topic 06</footer>
+  <script src="../assets/script.js"></script>
 </body>
 </html>

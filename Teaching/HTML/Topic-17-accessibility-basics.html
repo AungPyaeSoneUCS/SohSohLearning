@@ -4,29 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HTML Topic 17 - Accessibility Basics</title>
-  <style>
-    :root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--primary:#2563eb;--border:#e5e7eb}
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
-    .header{background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;padding:32px 20px;text-align:center}
-    .header h1{margin:0;font-size:clamp(24px,4vw,38px)} .header p{margin:8px 0 0;opacity:.95}
-    .container{max-width:980px;margin:28px auto;padding:0 18px}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 10px 28px rgba(15,23,42,.05)}
-    h2{margin-top:0;color:#111827} ul,ol{padding-left:22px}
-    pre{background:#0f172a;color:#e5e7eb;padding:16px;border-radius:12px;overflow:auto;line-height:1.5}
-    code{font-family:Consolas,monospace}
-    .nav{display:flex;gap:12px;flex-wrap:wrap}
-    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;font-weight:600}
-    .btn.secondary{background:#64748b} .muted{color:var(--muted)}
-  </style>
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="header">
-    <p>HTML Teaching • Topic 17 / 24</p>
-    <h1>Accessibility Basics</h1>
-    <p>Learn Accessibility Basics with a clear explanation and example.</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="badge">HTML Teaching • Topic 17 / 24</span>
+      <h1>Accessibility Basics</h1>
+      <p>Learn Accessibility Basics with a clear explanation and example.</p>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn secondary" type="button" aria-pressed="false">🌙 Dark Mode</button>
+        <a class="btn secondary" href="./index.html">Back to HTML Index</a>
+        <a class="btn secondary" href="../../index.html">Root Home</a>
+      </div>
+    </div>
   </header>
   <main class="container">
-    <section class="card">
+    <section class="card reveal">
       <h2>Objective</h2>
       <ul>
         <li>Understand Accessibility Basics.</li>
@@ -34,7 +28,7 @@
         <li>Practice with a working example.</li>
       </ul>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Key Points</h2>
       <ul>
         <li>Use semantic elements and labels.</li>
@@ -42,7 +36,7 @@
         <li>Ensure keyboard and screen-reader friendliness.</li>
       </ul>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Example</h2>
       <pre><code>&lt;img src="profile.jpg" alt="Profile photo of Aung Aung"&gt;
 
@@ -52,7 +46,7 @@
   &lt;button type="submit"&gt;Subscribe&lt;/button&gt;
 &lt;/form&gt;</code></pre>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Practice</h2>
       <ol>
         <li>Type the example yourself.</li>
@@ -60,22 +54,24 @@
         <li>Explain the concept in your own words.</li>
       </ol>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Mini Task</h2>
       <p>Improve a form/image snippet with accessibility attributes.</p>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Summary</h2>
       <p>Accessibility Basics is a core HTML topic. Master it by practicing small examples.</p>
     </section>
-    <section class="card">
+    <section class="card reveal">
       <h2>Navigation</h2>
       <div class="nav">
-        <a class="btn secondary" href="Topic-16-meta-tags-and-seo-basics.html">Previous: Meta Tags and SEO Basics</a>
-        <a class="btn" href="Topic-18-forms-validation-attributes.html">Next: Forms Validation Attributes</a>
-        <a class="btn secondary" href="Topic-17-accessibility-basics.md">Markdown Version</a>
+        <a class="btn secondary" href="Topic-16-meta-tags-and-seo-basics.html">← Previous: Meta Tags and SEO Basics</a>
+        <a class="btn" href="Topic-18-forms-validation-attributes.html">Next: Forms Validation Attributes →</a>
+        <a class="btn ghost" href="Topic-17-accessibility-basics.md">Markdown Version</a>
       </div>
     </section>
   </main>
+  <footer class="footer-note">SohSohLearning Teaching • HTML Topic 17</footer>
+  <script src="../assets/script.js"></script>
 </body>
 </html>
