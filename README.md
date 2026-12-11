@@ -1,91 +1,62 @@
 # SohSohLearning
 
-A hands-on web development learning repository with practical **HTML**, **CSS**, and **JavaScript** examples — from beginner basics to mini projects.
+A structured web development learning repository organized into **HTML**, **CSS**, and **JavaScript** with a day-by-day path from **basic to advanced**.
 
-## Overview
-
-This repository is a personal learning workspace for practicing front-end fundamentals. It includes day-by-day exercises and a larger collection of JavaScript examples you can open directly in the browser.
-
-## What's Inside
+## Root Structure
 
 ```text
 SohSohLearning/
-├── HTML/                # HTML practice files
-├── CSS/                 # CSS practice files
-├── JS/                  # JavaScript learning examples (Day 1 - Day 10)
-├── JS-150-Projects/     # 150 JavaScript examples + mini projects (with index)
-├── TaKuKu/              # Small practice project
+├── 1.HTML/                  # Pure HTML lessons (Day 001 - Day 100)
+├── 2.CSS/                   # External CSS files (Day 001 - Day 100)
+├── 3.JS/                    # External JavaScript files (Day 001 - Day 100)
 └── README.md
 ```
 
-## JavaScript Learning Path (`JS/`)
+## Learning Path (Day 001 - Day 100)
 
-The `JS/` folder is organized by day/topic:
+The lessons are split by level:
 
-- **Day 1** — Basic JavaScript, DOM changes, external JS, simple events
-- **Day 2** — Conditions, loops, switch case, calculator practice
-- **Day 4** — Calculator examples
-- **Day 5** — Arrays, objects, DOM manipulation, strings, functions
-- **Day 6** — Conditionals and loops (10 examples)
-- **Day 7** — Arrays and objects (10 examples)
-- **Day 8** — DOM and events (10 examples)
-- **Day 9** — Math, Date, timers, localStorage, try/catch, modern syntax (10 examples)
-- **Day 10** — Mini practice apps (10 examples)
+- **Day 001 - Day 030**: Basic
+- **Day 031 - Day 070**: Intermediate
+- **Day 071 - Day 100**: Advanced
 
-## JavaScript 150 Projects (`JS-150-Projects/`)
+Each day uses the same folder name across all three roots:
 
-A curated collection of **150 beginner-friendly JavaScript examples** organized into 15 categories:
+```text
+1.HTML/Day001-Introduction/index.html
+2.CSS/Day001-Introduction/style.css
+3.JS/Day001-Introduction/script.js
+```
 
-| Category | Topics |
-|---|---|
-| 01. Basics | Variables, data types, console, input/output, arithmetic |
-| 02. Operators & Conditions | Comparisons, logic, if/else, switch, ternary |
-| 03. Loops | for, while, do...while, for...of, for...in |
-| 04. Functions | Parameters, return values, arrow functions, callbacks |
-| 05. Arrays | map, filter, reduce, sort, spread |
-| 06. Strings | slice, replace, split/join, template literals |
-| 07. Objects | Methods, destructuring, JSON, nested objects |
-| 08. DOM | Selectors, styling, create/remove elements |
-| 09. Events | Click, input, keyboard, submit, delegation |
-| 10. Forms | Validation, radio/checkbox/select, form handling |
-| 11. Math & Date | Math methods, random, date formatting |
-| 12. Time & Storage | setTimeout, interval, clock, stopwatch, localStorage |
-| 13. ES6+ Modern JS | Destructuring, spread/rest, optional chaining, Map/Set |
-| 14. Async, JSON & API | Promises, async/await, fetch, loading states |
-| 15. Mini Projects | Counter, todo, calculator, BMI, quiz, password generator |
+### How the files connect
 
-**Start here:** open [`JS-150-Projects/index.html`](./JS-150-Projects/index.html) for the full catalog.
+- HTML is kept **pure/structural** and links to external assets.
+- CSS is stored in `2.CSS/` and connected with `<link rel="stylesheet" ...>`.
+- JavaScript is stored in `3.JS/` and connected with `<script src="..."></script>`.
+
+## Included Projects
+
+- `1.HTML/TaKuKu/` — small HTML practice project
+- `3.JS/JS-150-Projects/` — 150 JavaScript examples and mini projects  
+  Open: [`3.JS/JS-150-Projects/index.html`](./3.JS/JS-150-Projects/index.html)
 
 ## How to Run
 
-### Option 1: Open directly
-Open any `.html` file in your browser.
-
-### Option 2: Use a local server (recommended)
+1. Open any `1.HTML/DayXXX-.../index.html` file in your browser.
+2. For best results, run a local server from the repository root:
 
 ```bash
-# Python
 python -m http.server 8000
-
-# Node (if installed)
-npx serve .
 ```
 
 Then visit `http://localhost:8000`.
 
-## Goals
-
-- Practice core web development concepts
-- Build confidence with small, focused examples
-- Learn JavaScript by writing and running real code
-- Grow from basics to mini projects
-
 ## Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
+- HTML5 (Pure HTML structure)
+- CSS3 (External stylesheets)
+- JavaScript (External scripts)
 
-## Notes
+## Goal
 
-This is a learning repository, so examples are intentionally simple and beginner-friendly. Some files may include experiments and practice variations.
+Practice web development step by step with a clean folder structure and connected HTML, CSS, and JS files.

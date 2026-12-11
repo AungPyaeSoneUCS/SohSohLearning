@@ -1,0 +1,102 @@
+/* Day 100 - Final Project Page (Advanced) */
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.day-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.subtitle { max-width: 700px; margin: 10px auto 0; opacity: 0.95; }
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.example-area { margin-top: 12px; }
+.hint { color: var(--muted); }
+
+button, input, select, textarea {
+  font: inherit;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover { background: #1d4ed8; }
+
+.output {
+  margin-top: 14px;
+  min-height: 24px;
+  font-weight: bold;
+  color: #065f46;
+}
+
+.demo-image, .avatar { max-width: 100%; border-radius: 10px; display: block; }
+.avatar { width: 120px; height: 120px; object-fit: cover; }
+
+.demo-table { width: 100%; border-collapse: collapse; }
+.demo-table th, .demo-table td { border: 1px solid #d1d5db; padding: 10px; text-align: left; }
+.demo-table th { background: #eff6ff; }
+
+.demo-form { display: grid; gap: 10px; max-width: 420px; }
+.demo-nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.demo-nav a { color: var(--accent); text-decoration: none; font-weight: bold; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; border-radius: 10px; display: block; }
+
+.mini-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-top: 10px; }
+.profile-card { max-width: 260px; padding: 16px; border: 1px solid var(--border); border-radius: 12px; text-align: center; }
+.profile-card .avatar { margin: 0 auto 12px; }
+
+.site-footer {
+  text-align: center;
+  padding: 24px 20px 40px;
+  color: var(--muted);
+}
