@@ -1,3 +1,1 @@
-const nameEl=document.getElementById('name'); const valueEl=document.getElementById('value'); const result=document.getElementById('result');
-document.getElementById('calcBtn').onclick=()=>{const n=nameEl.value.trim()||'User'; const v=Number(valueEl.value||0); result.textContent='Name: '+n+'\nValue: '+v+'\nDouble: '+(v*2)+'\nHalf: '+(v/2);};
-document.getElementById('resetBtn').onclick=()=>{nameEl.value=''; valueEl.value=''; result.textContent='Enter values and click the button.';};
+function convert(){const v=parseFloat(document.getElementById('temp').value||0);const dir=document.getElementById('dir').value;const out=dir==='c2f'?(v*9/5)+32:(v-32)*5/9;document.getElementById('result').textContent=out.toFixed(2)+' '+(dir==='c2f'?'°F':'°C');}document.getElementById('convert').onclick=convert;convert();

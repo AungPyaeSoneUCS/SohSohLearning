@@ -1,5 +1,8 @@
-let data={todo:['Plan project'],doing:['Build UI'],done:['Setup repo']};
-function render(){ ['todo','doing','done'].forEach(col=>{ document.getElementById(col).innerHTML=data[col].map((t,i)=>`<li><span>${t}</span><span>${col!=='todo'?'<button class="secondary" onclick="move(\''+col+'\','+i+',-1)">◀</button>':''}${col!=='done'?'<button onclick="move(\''+col+'\','+i+',1)">▶</button>':''}</span></li>`).join('') || '<li class="muted">Empty</li>'; }); }
-function move(col,i,dir){ const cols=['todo','doing','done']; const next=cols[cols.indexOf(col)+dir]; const [item]=data[col].splice(i,1); data[next].push(item); render(); }
-document.getElementById('addBtn').onclick=()=>{ const v=document.getElementById('taskInput').value.trim(); if(!v) return; data.todo.push(v); document.getElementById('taskInput').value=''; render(); };
+let items=["First item","Second item","Third item"];
+const input=document.getElementById('itemInput');
+const list=document.getElementById('list');
+function render(){ list.innerHTML = items.length ? items.map((item,i)=>'<li><span>'+item+'</span><button class="danger" onclick="removeItem('+i+')">Delete</button></li>').join('') : '<li class="muted">No items yet.</li>'; }
+window.removeItem=function(i){ items.splice(i,1); render(); };
+document.getElementById('addBtn').onclick=function(){ const v=input.value.trim(); if(!v) return; items.push(v); input.value=''; render(); };
+input.addEventListener('keydown',function(e){ if(e.key==='Enter') document.getElementById('addBtn').click(); });
 render();

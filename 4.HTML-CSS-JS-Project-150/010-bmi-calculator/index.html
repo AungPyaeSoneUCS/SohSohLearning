@@ -12,8 +12,7 @@
     <p>Project 010 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>BMI Calculator</h2><div class="grid"><div><label>Name</label><input id="name" placeholder="Enter name" style="width:100%"></div><div><label>Value / Amount</label><input id="value" type="number" placeholder="0" style="width:100%"></div></div><div class="row" style="margin-top:12px"><button id="calcBtn">Calculate / Save</button><button id="resetBtn" class="secondary">Reset</button></div></section>
-    <section class="card"><h2>Result</h2><pre id="result" class="panel">Enter values and click the button.</pre></section>
+    <section class="card"><h2>BMI Calculator</h2><div class="row"><div style="flex:1;min-width:180px"><label for="weight">Weight (kg)</label><input id="weight" type="number" placeholder="e.g. 65"></div><div style="flex:1;min-width:180px"><label for="height">Height (cm)</label><input id="height" type="number" placeholder="e.g. 170"></div></div><div class="row" style="margin-top:14px"><button id="calcBtn">Calculate BMI</button><button id="resetBtn" class="secondary">Reset</button></div></section><section class="card"><h2>Result</h2><div id="result" class="panel muted">Enter your weight and height.</div></section>
   </main>
   <script src="script.js"></script>
 </body>

@@ -1,4 +1,8 @@
-const images=[{src:'https://picsum.photos/seed/p1/800/400',caption:'Image 1'},{src:'https://picsum.photos/seed/p2/800/400',caption:'Image 2'},{src:'https://picsum.photos/seed/p3/800/400',caption:'Image 3'},{src:'https://picsum.photos/seed/p4/800/400',caption:'Image 4'}];
-const gallery=document.getElementById('gallery'); const preview=document.getElementById('preview'); const caption=document.getElementById('caption');
-gallery.innerHTML=images.map((img,i)=>`<div class="panel" style="cursor:pointer" onclick="show(${i})"><img src="${img.src}" alt="${img.caption}"><p>${img.caption}</p></div>`).join('');
-function show(i){preview.src=images[i].src; caption.textContent=images[i].caption;} show(0);
+let items=["First item","Second item","Third item"];
+const input=document.getElementById('itemInput');
+const list=document.getElementById('list');
+function render(){ list.innerHTML = items.length ? items.map((item,i)=>'<li><span>'+item+'</span><button class="danger" onclick="removeItem('+i+')">Delete</button></li>').join('') : '<li class="muted">No items yet.</li>'; }
+window.removeItem=function(i){ items.splice(i,1); render(); };
+document.getElementById('addBtn').onclick=function(){ const v=input.value.trim(); if(!v) return; items.push(v); input.value=''; render(); };
+input.addEventListener('keydown',function(e){ if(e.key==='Enter') document.getElementById('addBtn').click(); });
+render();

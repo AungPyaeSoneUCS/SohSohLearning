@@ -1,4 +1,8 @@
-let score=0; const scoreEl=document.getElementById('score'); const status=document.getElementById('status'); const board=document.getElementById('board');
-function reset(){score=0; scoreEl.textContent=score; status.textContent='Ready.'; board.innerHTML=''; for(let i=1;i<=9;i++){ const b=document.createElement('button'); b.textContent='Tile '+i; b.onclick=()=>{ score++; scoreEl.textContent=score; b.textContent='✓'; b.disabled=true; status.textContent='You clicked tile '+i; }; board.appendChild(b);} }
-document.getElementById('startBtn').onclick=()=>{ status.textContent='Game running! Click tiles.'; if(!board.children.length) reset(); };
-document.getElementById('resetBtn').onclick=reset; reset();
+let items=["First item","Second item","Third item"];
+const input=document.getElementById('itemInput');
+const list=document.getElementById('list');
+function render(){ list.innerHTML = items.length ? items.map((item,i)=>'<li><span>'+item+'</span><button class="danger" onclick="removeItem('+i+')">Delete</button></li>').join('') : '<li class="muted">No items yet.</li>'; }
+window.removeItem=function(i){ items.splice(i,1); render(); };
+document.getElementById('addBtn').onclick=function(){ const v=input.value.trim(); if(!v) return; items.push(v); input.value=''; render(); };
+input.addEventListener('keydown',function(e){ if(e.key==='Enter') document.getElementById('addBtn').click(); });
+render();

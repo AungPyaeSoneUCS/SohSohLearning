@@ -1,3 +1,1 @@
-const nameEl=document.getElementById('name'); const valueEl=document.getElementById('value'); const result=document.getElementById('result');
-document.getElementById('calcBtn').onclick=()=>{const n=nameEl.value.trim()||'User'; const v=Number(valueEl.value||0); result.textContent='Name: '+n+'\nValue: '+v+'\nDouble: '+(v*2)+'\nHalf: '+(v/2);};
-document.getElementById('resetBtn').onclick=()=>{nameEl.value=''; valueEl.value=''; result.textContent='Enter values and click the button.';};
+function calc(){const p=parseFloat(document.getElementById('p').value||0);const r=parseFloat(document.getElementById('r').value||0);const t=parseFloat(document.getElementById('t').value||0);const interest=p*r*t/100;const total=p+interest;document.getElementById('result').innerHTML='<p>Interest: <strong>$'+interest.toFixed(2)+'</strong></p><p>Total Amount: <strong>$'+total.toFixed(2)+'</strong></p>';}document.getElementById('calc').onclick=calc;calc();

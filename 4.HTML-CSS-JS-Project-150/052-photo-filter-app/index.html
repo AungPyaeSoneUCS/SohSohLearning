@@ -12,8 +12,17 @@
     <p>Project 052 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>Gallery</h2><div class="grid" id="gallery"></div></section>
-    <section class="card"><h2>Preview</h2><img id="preview" src="https://picsum.photos/seed/p1/800/400" alt="Preview"><p id="caption" class="muted">Select an image.</p></section>
+    <section class="card">
+      <h2>Photo Filter App</h2>
+      <div class="row">
+        <input id="itemInput" placeholder="Type here..." style="flex:1">
+        <button id="addBtn">Add</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Items</h2>
+      <ul id="list" class="list"></ul>
+    </section>
   </main>
   <script src="script.js"></script>
 </body>

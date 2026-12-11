@@ -12,7 +12,17 @@
     <p>Project 098 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>2048 UI</h2><p class="muted">Simple interactive demo.</p><div class="row"><button id="startBtn">Start / Action</button><button id="resetBtn" class="secondary">Reset</button></div><p class="total" style="margin-top:16px">Score: <span id="score">0</span></p><p id="status" class="muted">Ready.</p><div id="board" class="grid" style="margin-top:12px"></div></section>
+    <section class="card">
+      <h2>2048 UI</h2>
+      <div class="row">
+        <input id="itemInput" placeholder="Type here..." style="flex:1">
+        <button id="addBtn">Add</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Items</h2>
+      <ul id="list" class="list"></ul>
+    </section>
   </main>
   <script src="script.js"></script>
 </body>

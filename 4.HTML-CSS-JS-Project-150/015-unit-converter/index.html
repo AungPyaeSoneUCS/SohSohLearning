@@ -12,8 +12,7 @@
     <p>Project 015 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>Unit Converter</h2><div class="grid"><div><label>Name</label><input id="name" placeholder="Enter name" style="width:100%"></div><div><label>Value / Amount</label><input id="value" type="number" placeholder="0" style="width:100%"></div></div><div class="row" style="margin-top:12px"><button id="calcBtn">Calculate / Save</button><button id="resetBtn" class="secondary">Reset</button></div></section>
-    <section class="card"><h2>Result</h2><pre id="result" class="panel">Enter values and click the button.</pre></section>
+    <section class="card"><h2>Unit Converter (Length)</h2><div class="row"><div style="flex:1;min-width:160px"><label for="value">Value</label><input id="value" type="number" value="1"></div><div style="flex:1;min-width:160px"><label for="from">From</label><select id="from"><option value="m">Meters</option><option value="km">Kilometers</option><option value="cm">Centimeters</option><option value="ft">Feet</option></select></div><div style="flex:1;min-width:160px"><label for="to">To</label><select id="to"><option value="km">Kilometers</option><option value="m">Meters</option><option value="cm">Centimeters</option><option value="ft">Feet</option></select></div></div><div class="row" style="margin-top:14px"><button id="convert">Convert</button></div></section><section class="card"><h2>Result</h2><div id="result" class="panel total">0.001</div></section>
   </main>
   <script src="script.js"></script>
 </body>

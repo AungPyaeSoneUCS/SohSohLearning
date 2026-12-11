@@ -12,8 +12,7 @@
     <p>Project 007 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><div class="row"><input id="search" placeholder="Search..." style="flex:1"><button id="addBtn">Add Sample</button></div></section>
-    <section class="card"><h2>Items</h2><div id="items" class="grid"></div></section>
+    <section class="card"><h2>Generate Password</h2><div class="row"><div style="flex:1;min-width:180px"><label for="length">Length</label><input id="length" type="number" min="4" max="32" value="12"></div></div><div class="row" style="margin-top:12px"><label style="display:flex;gap:8px;align-items:center"><input id="upper" type="checkbox" checked style="width:auto">Uppercase</label><label style="display:flex;gap:8px;align-items:center"><input id="nums" type="checkbox" checked style="width:auto">Numbers</label><label style="display:flex;gap:8px;align-items:center"><input id="syms" type="checkbox" style="width:auto">Symbols</label></div><div class="row" style="margin-top:14px"><button id="gen">Generate</button><button id="copy" class="secondary">Copy</button></div></section><section class="card"><h2>Password</h2><div id="out" class="panel big" style="font-size:28px;word-break:break-all">Click generate</div><p id="msg" class="output muted"></p></section>
   </main>
   <script src="script.js"></script>
 </body>

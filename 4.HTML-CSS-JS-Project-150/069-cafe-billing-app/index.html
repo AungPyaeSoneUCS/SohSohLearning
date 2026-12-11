@@ -12,9 +12,17 @@
     <p>Project 069 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>Menu Items</h2><div id="menu" class="grid"></div></section>
-    <section class="card"><h2>Current Order</h2><table><thead><tr><th>Item</th><th>Qty</th><th>Price</th><th></th></tr></thead><tbody id="orderBody"></tbody></table>
-    <p class="total">Total: $<span id="total">0.00</span></p><div class="row"><button id="payBtn">Pay / Print Receipt</button><button id="clearBtn" class="secondary">Clear</button></div><pre id="receipt" class="panel" style="margin-top:12px;white-space:pre-wrap"></pre></section>
+    <section class="card">
+      <h2>Cafe Billing App</h2>
+      <div class="row">
+        <input id="itemInput" placeholder="Type here..." style="flex:1">
+        <button id="addBtn">Add</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Items</h2>
+      <ul id="list" class="list"></ul>
+    </section>
   </main>
   <script src="script.js"></script>
 </body>

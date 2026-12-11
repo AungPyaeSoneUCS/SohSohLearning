@@ -1,6 +1,1 @@
-let items=[{title:'Color Picker Item 1',desc:'This is a sample item.'},{title:'Color Picker Item 2',desc:'You can search and add more.'},{title:'Color Picker Item 3',desc:'Built with HTML, CSS, and JS.'}];
-const itemsEl=document.getElementById('items'); const search=document.getElementById('search');
-function render(){ const q=search.value.toLowerCase(); const filtered=items.filter(i=>i.title.toLowerCase().includes(q)||i.desc.toLowerCase().includes(q)); itemsEl.innerHTML=filtered.map((i,idx)=>`<div class="panel"><h3>${i.title}</h3><p class="muted">${i.desc}</p><button class="danger" onclick="removeItem(${idx})">Remove</button></div>`).join('') || '<p class="muted">No items found.</p>'; }
-function removeItem(idx){ items.splice(idx,1); render(); }
-document.getElementById('addBtn').onclick=()=>{ items.push({title:'Color Picker Item '+(items.length+1), desc:'Newly added item.'}); render(); };
-search.oninput=render; render();
+const picker=document.getElementById('picker');const hex=document.getElementById('hex');const preview=document.getElementById('preview');const label=document.getElementById('label');function apply(v){preview.style.background=v;label.textContent=v;picker.value=v;hex.value=v;}picker.oninput=e=>apply(e.target.value);hex.oninput=e=>{const v=e.target.value.trim(); if(/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(v)) apply(v);};

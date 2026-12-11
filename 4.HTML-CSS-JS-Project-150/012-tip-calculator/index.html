@@ -12,8 +12,7 @@
     <p>Project 012 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>Tip Calculator</h2><div class="grid"><div><label>Name</label><input id="name" placeholder="Enter name" style="width:100%"></div><div><label>Value / Amount</label><input id="value" type="number" placeholder="0" style="width:100%"></div></div><div class="row" style="margin-top:12px"><button id="calcBtn">Calculate / Save</button><button id="resetBtn" class="secondary">Reset</button></div></section>
-    <section class="card"><h2>Result</h2><pre id="result" class="panel">Enter values and click the button.</pre></section>
+    <section class="card"><h2>Tip Calculator</h2><div class="row"><div style="flex:1;min-width:160px"><label for="bill">Bill Amount</label><input id="bill" type="number" placeholder="e.g. 50"></div><div style="flex:1;min-width:160px"><label for="tip">Tip %</label><input id="tip" type="number" value="10"></div><div style="flex:1;min-width:160px"><label for="people">People</label><input id="people" type="number" value="1" min="1"></div></div><div class="row" style="margin-top:14px"><button id="calcBtn">Calculate</button></div></section><section class="card"><h2>Result</h2><div id="result" class="panel muted">Enter bill details.</div></section>
   </main>
   <script src="script.js"></script>
 </body>

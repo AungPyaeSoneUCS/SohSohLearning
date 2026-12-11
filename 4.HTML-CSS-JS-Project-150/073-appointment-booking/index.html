@@ -12,8 +12,7 @@
     <p>Project 073 / 150 • HTML + CSS + JS</p>
   </header>
   <main class="container">
-    <section class="card"><h2>Appointment Booking</h2><div class="grid"><div><label>Name</label><input id="name" placeholder="Enter name" style="width:100%"></div><div><label>Value / Amount</label><input id="value" type="number" placeholder="0" style="width:100%"></div></div><div class="row" style="margin-top:12px"><button id="calcBtn">Calculate / Save</button><button id="resetBtn" class="secondary">Reset</button></div></section>
-    <section class="card"><h2>Result</h2><pre id="result" class="panel">Enter values and click the button.</pre></section>
+    <section class="card"><h2>Appointment Booking</h2><div class="grid"><div><label for="name">Name</label><input id="name" placeholder="Your name"></div><div><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"></div></div><div style="margin-top:12px"><label for="message">Message / Details</label><textarea id="message" placeholder="Type details here..."></textarea></div><div class="row" style="margin-top:14px"><button id="submitBtn">Submit</button><button id="clearBtn" class="secondary">Clear</button></div><p id="status" class="output"></p></section><section class="card"><h2>Submitted Data</h2><div id="preview" class="panel muted">No submission yet.</div></section>
   </main>
   <script src="script.js"></script>
 </body>
