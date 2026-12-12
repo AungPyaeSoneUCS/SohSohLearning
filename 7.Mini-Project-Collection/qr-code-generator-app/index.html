@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container"><div class="card" style="max-width:620px;margin:0 auto;text-align:center">
+    <h1>QR Code Generator</h1><p class="muted">Enter text or a URL to generate a QR code.</p>
+    <input id="text" type="text" placeholder="https://example.com" style="margin-bottom:14px">
+    <div class="row" style="justify-content:center;margin-bottom:18px"><button id="gen">Generate QR</button><button id="clear" class="secondary">Clear</button></div>
+    <div class="panel"><img id="qr" alt="QR code will appear here" style="max-width:220px;width:100%;min-height:220px;object-fit:contain"></div>
+    <p class="muted" style="margin-top:12px">Uses a public QR image API.</p>
+  </div></div>
+
+<script src="script.js"></script>
+</body>
+</html>

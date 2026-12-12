@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container"><div class="card" style="max-width:620px;margin:0 auto;text-align:center">
+    <h1>Music Player App</h1><p class="muted">A simple playlist player (demo tracks).</p>
+    <div class="panel" style="margin-bottom:16px">
+      <div id="title" style="font-size:1.3rem;font-weight:700">Track Title</div>
+      <div id="artist" class="muted">Artist</div>
+      <input id="progress" type="range" min="0" max="100" value="0" style="margin:16px 0">
+      <div class="row" style="justify-content:center"><button id="prev" class="secondary">Prev</button><button id="play">Play</button><button id="next" class="secondary">Next</button></div>
+    </div>
+    <ul id="playlist" class="list" style="text-align:left"></ul>
+  </div></div>
+
+<script src="script.js"></script>
+</body>
+</html>

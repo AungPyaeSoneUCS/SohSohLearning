@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container"><div class="card" style="max-width:620px;margin:0 auto">
+    <h1>Form Validation App</h1><p class="muted">Sign up form with basic validation.</p>
+    <form id="form" novalidate>
+      <label>Name</label><input id="name" type="text" style="margin:6px 0 4px"><small id="eName" style="color:#dc2626"></small>
+      <div style="height:10px"></div>
+      <label>Email</label><input id="email" type="email" style="margin:6px 0 4px"><small id="eEmail" style="color:#dc2626"></small>
+      <div style="height:10px"></div>
+      <label>Password</label><input id="pass" type="password" style="margin:6px 0 4px"><small id="ePass" style="color:#dc2626"></small>
+      <div style="height:10px"></div>
+      <label>Confirm Password</label><input id="confirm" type="password" style="margin:6px 0 4px"><small id="eConfirm" style="color:#dc2626"></small>
+      <div style="height:16px"></div>
+      <button type="submit">Create Account</button>
+    </form>
+    <p id="ok" style="color:#059669;font-weight:600;margin-top:14px"></p>
+  </div></div>
+
+<script src="script.js"></script>
+</body>
+</html>

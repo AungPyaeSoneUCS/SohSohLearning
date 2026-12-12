@@ -1,0 +1,5 @@
+
+const products=[{name:'Wireless Mouse',cat:'Electronics',price:25},{name:'Keyboard',cat:'Electronics',price:75},{name:'Headphones',cat:'Electronics',price:120},{name:'T-Shirt',cat:'Fashion',price:20},{name:'Sneakers',cat:'Fashion',price:90},{name:'Jacket',cat:'Fashion',price:140},{name:'Lamp',cat:'Home',price:45},{name:'Coffee Maker',cat:'Home',price:110},{name:'Pillow',cat:'Home',price:30}];
+const grid=document.getElementById('grid');const cat=document.getElementById('cat');const price=document.getElementById('price');
+function render(){const c=cat.value;const p=price.value;const list=products.filter(x=>{const catOk=c==='all'||x.cat===c;const priceOk=p==='all'||(p==='low'&&x.price<50)||(p==='mid'&&x.price>=50&&x.price<=100)||(p==='high'&&x.price>100);return catOk&&priceOk;});grid.innerHTML=list.map(x=>`<div class="product"><span class="badge">${x.cat}</span><h3 style="margin-top:10px">${x.name}</h3><p class="muted">$${x.price}</p></div>`).join('')||'<p class="muted">No products found.</p>';}
+cat.onchange=render;price.onchange=render;render();
