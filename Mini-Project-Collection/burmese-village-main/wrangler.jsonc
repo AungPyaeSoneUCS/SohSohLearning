@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static site on Cloudflare Pages. Deploy with: ./deploy.sh
+  // deploy.sh stages the public files into dist/ first, because
+  // `wrangler pages deploy` has no ignore mechanism of its own.
+  "name": "burmese-village",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-07-31"
+}
