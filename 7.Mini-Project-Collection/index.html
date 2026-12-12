@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Project Collection</title>
+  <style>
+    :root{--bg:#f6f8fc;--card:#fff;--text:#1f2937;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb;--accent2:#0f766e;--shadow:0 8px 24px rgba(15,23,42,.08)}
+    *{box-sizing:border-box} body{margin:0;font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;background:linear-gradient(180deg,#eaf2ff 0%,var(--bg) 220px);color:var(--text);line-height:1.6}
+    .wrap{max-width:1100px;margin:0 auto;padding:32px 20px 48px}
+    .hero{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:24px}
+    h1{margin:0 0 8px;font-size:clamp(28px,4vw,42px)} p{margin:0;color:var(--muted)}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .pill{background:#eff6ff;color:#1d4ed8;padding:6px 12px;border-radius:999px;font-size:.88rem;font-weight:600}
+    .pill.green{background:#ecfdf5;color:#047857}
+    .section{margin-top:28px}
+    .section h2{margin:0 0 14px;font-size:1.2rem}
+    .list{display:grid;gap:12px}
+    .item{display:grid;grid-template-columns:56px 1.4fr 1.2fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 2px 8px rgba(15,23,42,.04)}
+    .num{width:42px;height:42px;border-radius:12px;background:#eff6ff;color:#1d4ed8;display:grid;place-items:center;font-weight:800}
+    .name{font-weight:700}
+    .code{color:var(--muted);font-size:.92rem;word-break:break-word}
+    .level{font-size:.8rem;font-weight:700;padding:5px 10px;border-radius:999px;justify-self:start}
+    .easy{background:#ecfdf5;color:#047857}.medium{background:#fff7ed;color:#c2410c}.hard{background:#fef2f2;color:#b91c1c}
+    a.open{color:var(--accent);text-decoration:none;font-weight:700;white-space:nowrap}
+    a.open:hover{text-decoration:underline}
+    .toplink{display:inline-block;margin-top:14px;color:var(--accent);text-decoration:none;font-weight:600}
+    @media (max-width:800px){.item{grid-template-columns:48px 1fr;}.code{grid-column:2}.level{grid-column:2}.open{grid-column:2}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Mini Project Collection</h1>
+      <p>A collection of practice projects, sorted from easy to hard. Each entry shows the project number, meaningful full name, and project code (folder name).</p>
+      <div class="meta">
+        <span class="pill">30 Projects</span>
+        <span class="pill green">Sorted: Easy → Hard</span>
+      </div>
+      <a class="toplink" href="../index.html">← Back to SohSohLearning</a>
+    </section>
+
+    <section class="section">
+      <h2>Project List (Easy → Hard)</h2>
+      <div class="list">
+        <div class="item"><div class="num">1</div><div class="name">Age Calculator App</div><div class="code">Code: <code>age-calculator</code></div><span class="level easy">Easy</span><a class="open" href="./age-calculator/index.html">Open</a></div>
+        <div class="item"><div class="num">2</div><div class="name">Background Video Landing Page</div><div class="code">Code: <code>background-video</code></div><span class="level easy">Easy</span><a class="open" href="./background-video/index.html">Open</a></div>
+        <div class="item"><div class="num">3</div><div class="name">Basic Calculator App</div><div class="code">Code: <code>basic-calculator</code></div><span class="level easy">Easy</span><a class="open" href="./basic-calculator/index.html">Open</a></div>
+        <div class="item"><div class="num">4</div><div class="name">Counter App</div><div class="code">Code: <code>counter</code></div><span class="level easy">Easy</span><a class="open" href="./counter/index.html">Open</a></div>
+        <div class="item"><div class="num">5</div><div class="name">Dark Mode Toggle App</div><div class="code">Code: <code>dark-mode-toggle</code></div><span class="level easy">Easy</span><a class="open" href="./dark-mode-toggle/index.html">Open</a></div>
+        <div class="item"><div class="num">6</div><div class="name">Digital Clock App</div><div class="code">Code: <code>digital-clock</code></div><span class="level easy">Easy</span><a class="open" href="./digital-clock/index.html">Open</a></div>
+        <div class="item"><div class="num">7</div><div class="name">Mini Calendar App</div><div class="code">Code: <code>mini-calendar</code></div><span class="level easy">Easy</span><a class="open" href="./mini-calendar/index.html">Open</a></div>
+        <div class="item"><div class="num">8</div><div class="name">Real-Time Character Counter App</div><div class="code">Code: <code>real-time-character-counter</code></div><span class="level easy">Easy</span><a class="open" href="./real-time-character-counter/index.html">Open</a></div>
+        <div class="item"><div class="num">9</div><div class="name">Social Media Selector Menu</div><div class="code">Code: <code>social-media-selector-menu</code></div><span class="level easy">Easy</span><a class="open" href="./social-media-selector-menu/index.html">Open</a></div>
+        <div class="item"><div class="num">10</div><div class="name">Step Progress Bar</div><div class="code">Code: <code>step-progress-bar</code></div><span class="level easy">Easy</span><a class="open" href="./step-progress-bar/index.html">Open</a></div>
+
+        <div class="item"><div class="num">11</div><div class="name">Digital Team Agency Website</div><div class="code">Code: <code>2075_digital_team</code></div><span class="level easy">Easy</span><a class="open" href="./2075_digital_team/index.html">Open</a></div>
+        <div class="item"><div class="num">12</div><div class="name">Zentro Restaurant Website</div><div class="code">Code: <code>2076_zentro</code></div><span class="level easy">Easy</span><a class="open" href="./2076_zentro/index.html">Open</a></div>
+        <div class="item"><div class="num">13</div><div class="name">Health Medical Website</div><div class="code">Code: <code>2098_health</code></div><span class="level easy">Easy</span><a class="open" href="./2098_health/index.html">Open</a></div>
+        <div class="item"><div class="num">14</div><div class="name">Soft Landing App Landing Page</div><div class="code">Code: <code>2106_soft_landing</code></div><span class="level easy">Easy</span><a class="open" href="./2106_soft_landing/index.html">Open</a></div>
+        <div class="item"><div class="num">15</div><div class="name">Known Education Website</div><div class="code">Code: <code>templatemo_516_known</code></div><span class="level easy">Easy</span><a class="open" href="./templatemo_516_known/index.html">Open</a></div>
+        <div class="item"><div class="num">16</div><div class="name">Training Studio Gym Website</div><div class="code">Code: <code>templatemo_548_training_studio</code></div><span class="level easy">Easy</span><a class="open" href="./templatemo_548_training_studio/index.html">Open</a></div>
+        <div class="item"><div class="num">17</div><div class="name">Grad School Education Website</div><div class="code">Code: <code>templatemo_557_grad_school</code></div><span class="level easy">Easy</span><a class="open" href="./templatemo_557_grad_school/index.html">Open</a></div>
+
+        <div class="item"><div class="num">18</div><div class="name">BookSaw Book Store Website</div><div class="code">Code: <code>booksaw-1.0.0</code></div><span class="level medium">Medium</span><a class="open" href="./booksaw-1.0.0/index.html">Open</a></div>
+        <div class="item"><div class="num">19</div><div class="name">Feane Fast Food Restaurant Website</div><div class="code">Code: <code>feane-1.0.0</code></div><span class="level medium">Medium</span><a class="open" href="./feane-1.0.0/index.html">Open</a></div>
+        <div class="item"><div class="num">20</div><div class="name">eNno Creative Agency Website</div><div class="code">Code: <code>eNno-1.0.0</code></div><span class="level medium">Medium</span><a class="open" href="./eNno-1.0.0/index.html">Open</a></div>
+        <div class="item"><div class="num">21</div><div class="name">Finance Business Company Website</div><div class="code">Code: <code>templatemo_545_finance_business</code></div><span class="level medium">Medium</span><a class="open" href="./templatemo_545_finance_business/index.html">Open</a></div>
+        <div class="item"><div class="num">22</div><div class="name">Sixteen Clothing Ecommerce Website</div><div class="code">Code: <code>templatemo_546_sixteen_clothing</code></div><span class="level medium">Medium</span><a class="open" href="./templatemo_546_sixteen_clothing/index.html">Open</a></div>
+        <div class="item"><div class="num">23</div><div class="name">FoodMart Grocery Store Website</div><div class="code">Code: <code>FoodMart-1.0.0</code></div><span class="level medium">Medium</span><a class="open" href="./FoodMart-1.0.0/index.html">Open</a></div>
+        <div class="item"><div class="num">24</div><div class="name">MediLab Medical Clinic Website</div><div class="code">Code: <code>MediLab-1.0.0</code></div><span class="level medium">Medium</span><a class="open" href="./MediLab-1.0.0/index.html">Open</a></div>
+        <div class="item"><div class="num">25</div><div class="name">Yummy Restaurant Website</div><div class="code">Code: <code>yummy-red-1.0.0</code></div><span class="level medium">Medium</span><a class="open" href="./yummy-red-1.0.0/index.html">Open</a></div>
+
+        <div class="item"><div class="num">26</div><div class="name">Shopping Cart UI</div><div class="code">Code: <code>Shopping-Cart-Ui-main</code></div><span class="level medium">Medium</span><a class="open" href="./Shopping-Cart-Ui-main/cart.html">Open</a></div>
+        <div class="item"><div class="num">27</div><div class="name">Clothes Shopping Cart</div><div class="code">Code: <code>Shopping-Cart-Clothes</code></div><span class="level medium">Medium</span><a class="open" href="./Shopping-Cart-Clothes/index.html">Open</a></div>
+        <div class="item"><div class="num">28</div><div class="name">Mobile Shop Product Catalog</div><div class="code">Code: <code>Mobile-Shop-Project</code></div><span class="level medium">Medium</span><a class="open" href="./Mobile-Shop-Project/index.html">Open</a></div>
+        <div class="item"><div class="num">29</div><div class="name">Burmese Village Restaurant Website</div><div class="code">Code: <code>burmese-village-main</code></div><span class="level hard">Hard</span><a class="open" href="./burmese-village-main/index.html">Open</a></div>
+        <div class="item"><div class="num">30</div><div class="name">Fashion Shop PHP Website</div><div class="code">Code: <code>Fashion-Project-For-B12</code></div><span class="level hard">Hard</span><a class="open" href="./Fashion-Project-For-B12/index.php">Open</a></div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

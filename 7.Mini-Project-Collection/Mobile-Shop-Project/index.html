@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Shop Product Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">📱</span>
+      <div>
+        <h1>Mobile Shop</h1>
+        <p class="tagline">Find your next phone</p>
+      </div>
+    </div>
+    <div class="cart-pill" aria-live="polite">
+      Cart: <strong id="cartCount">0</strong>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <label class="search-wrap">
+        <span>Search</span>
+        <input id="searchInput" type="text" placeholder="Search phones..." />
+      </label>
+      <label class="search-wrap">
+        <span>Brand</span>
+        <select id="brandFilter">
+          <option value="all">All brands</option>
+          <option value="Apple">Apple</option>
+          <option value="Samsung">Samsung</option>
+          <option value="Xiaomi">Xiaomi</option>
+          <option value="Google">Google</option>
+        </select>
+      </label>
+      <label class="search-wrap">
+        <span>Sort by</span>
+        <select id="sortSelect">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </label>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Products</h2>
+        <p id="resultCount" class="muted"></p>
+      </div>
+      <div id="productGrid" class="grid"></div>
+      <p id="emptyState" class="empty" hidden>No phones match your search.</p>
+    </section>
+
+    <section class="cart-panel">
+      <div class="section-head">
+        <h2>Your Cart</h2>
+        <button id="clearCartBtn" class="btn btn-ghost" type="button">Clear cart</button>
+      </div>
+      <ul id="cartList" class="cart-list"></ul>
+      <p id="cartEmpty" class="muted">Your cart is empty.</p>
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Mini Project Collection — Mobile Shop Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
